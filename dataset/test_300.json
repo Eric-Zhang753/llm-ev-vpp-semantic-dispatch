@@ -1,0 +1,3771 @@
+[
+  {
+    "index": 0,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 83) around 5:15 PM and heading out again at 8:45 PM the same day, so it’s all happening tomorrow. I need to get about 6.62 kWh into the battery by then, and my charger can handle up to roughly 4 kW. Oh, and I’m totally fine with V2G—feel free to draw power back if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "83",
+      "Arrival Time": "Day1_17:15",
+      "Expected Departure Time": "Day1_20:45",
+      "Target Energy (kWh)": 6.62,
+      "Max Power (kW)": 4.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 1,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 187) around noon, like 12:30 PM sharp, and I’ve gotta unplug by 1:45 PM, so it’s just a short stop. I only need about 2.26 kWh to top up—nothing crazy. My charger can handle up to roughly 4.34 kW max, and yeah, I’m totally cool with V2G if you need to pull some power back; the flag’s set to 1. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "187",
+      "Arrival Time": "Day1_12:30",
+      "Expected Departure Time": "Day1_13:45",
+      "Target Energy (kWh)": 2.26,
+      "Max Power (kW)": 4.34,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 2,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 6:15 PM and need to leave again by 7:15 PM sharp. My EV ID is 178, and I’m only looking to top up about 2.84 kWh—nothing crazy. The charger can push up to roughly 6.5 kW max, so that should be plenty. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time, so please keep V2G turned off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "178",
+      "Arrival Time": "Day1_18:15",
+      "Expected Departure Time": "Day1_19:15",
+      "Target Energy (kWh)": 2.84,
+      "Max Power (kW)": 6.5,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 3,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 102—is rolling in tomorrow at 5:30 PM and I’ll be heading out again tomorrow at 9:00 PM, so I’ve got a solid three-and-a-half-hour window. I’m aiming to top up by about 9.55 kWh, and my charger can handle up to roughly 6.52 kW max. Oh, and I’m totally cool with V2G—feel free to draw from my battery if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "102",
+      "Arrival Time": "Day1_17:30",
+      "Expected Departure Time": "Day1_21:00",
+      "Target Energy (kWh)": 9.55,
+      "Max Power (kW)": 6.52,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 4,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 68) around 7:15 PM. I’m not planning to leave until 6:15 AM the next morning, so that’s plenty of time overnight. I’ll need to top up by about 37.3 kWh, and my charger maxes out at roughly 6.93 kW. Oh, and just so you know—I don’t want any V2G stuff enabled; keep it one-way charging only. Thanks!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "68",
+      "Arrival Time": "Day1_19:15",
+      "Expected Departure Time": "Day2_06:15",
+      "Target Energy (kWh)": 37.3,
+      "Max Power (kW)": 6.93,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 5,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 212. I’ll be plugging in tomorrow at 13:45, and I’ll need to unplug by 17:00 the same day, so that’s still tomorrow. I’m aiming to get about 16.2 kWh into the battery by then, and my charger can handle up to roughly 10.74 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "212",
+      "Arrival Time": "Day1_13:45",
+      "Expected Departure Time": "Day1_17:00",
+      "Target Energy (kWh)": 16.2,
+      "Max Power (kW)": 10.74,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 6,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 20) around 4:30 PM, and I’ll need to unplug by 6:15 PM sharp. I’m aiming to get about 9.4 kWh into the battery during that window, and my charger can handle up to roughly 12.2 kW max. Oh, and just so you know—no V2G, please; I’d rather not send power back to the grid this time. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "20",
+      "Arrival Time": "Day1_16:30",
+      "Expected Departure Time": "Day1_18:15",
+      "Target Energy (kWh)": 9.4,
+      "Max Power (kW)": 12.2,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 7,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 237. I’ll be plugging in tomorrow at 9:45 AM and need to unplug by 3:30 PM the same day, so it’s all happening tomorrow. I’m aiming to get about 17.4 kWh into the battery, and my charger tops out at roughly 7.09 kW. Oh, and just so you know—I don’t want any V2G stuff enabled; keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "237",
+      "Arrival Time": "Day1_09:45",
+      "Expected Departure Time": "Day1_15:30",
+      "Target Energy (kWh)": 17.4,
+      "Max Power (kW)": 7.09,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 8,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 96) around 2 p.m. and need to unplug by 5:45 p.m. sharp. I’m looking to charge up about 11.7 kWh during that window, and my charger can handle up to roughly 6.9 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on, so please keep V2G turned off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "96",
+      "Arrival Time": "Day1_14:00",
+      "Expected Departure Time": "Day1_17:45",
+      "Target Energy (kWh)": 11.7,
+      "Max Power (kW)": 6.9,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 9,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 222) around 11:15 AM and need to unplug by 1:45 PM, so that’s a solid two-and-a-half-hour window. I’m aiming to get about 5.27 kWh into the battery during that time, and my charger can handle up to roughly 7 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled, so you’re welcome to draw power back if the grid’s stressed. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "222",
+      "Arrival Time": "Day1_11:15",
+      "Expected Departure Time": "Day1_13:45",
+      "Target Energy (kWh)": 5.27,
+      "Max Power (kW)": 7.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 10,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note for tomorrow’s charging plan—my EV, ID 277, should be plugging in around **tomorrow 12:30 PM**, and I’ll be heading out again by **tomorrow 5:30 PM**. I’m aiming to get about **11.8 kWh** into the battery during that window, and my charger can handle up to roughly **6.3 kW** max. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "277",
+      "Arrival Time": "Day1_12:30",
+      "Expected Departure Time": "Day1_17:30",
+      "Target Energy (kWh)": 11.8,
+      "Max Power (kW)": 6.3,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 11,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 215) will be plugging in at 09:00 sharp and I’ll need to unplug by 10:15, so it’s just a short window. I’m aiming to get about 5.23 kWh into the battery during that time, and my charger can handle up to roughly 11.6 kW max. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "215",
+      "Arrival Time": "Day1_09:00",
+      "Expected Departure Time": "Day1_10:15",
+      "Target Energy (kWh)": 5.23,
+      "Max Power (kW)": 11.6,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 12,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 90) will be pulling in at 5:30 PM and heading out again at 10:15 PM the same day, so it’s all happening tomorrow. I’ll need to top up with about 11.2 kWh by the time I leave, and my charger can handle up to roughly 6.16 kW max. Oh, and I’d prefer not to do any V2G stuff this time—so please keep that disabled. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "90",
+      "Arrival Time": "Day1_17:30",
+      "Expected Departure Time": "Day1_22:15",
+      "Target Energy (kWh)": 11.2,
+      "Max Power (kW)": 6.16,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 13,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID #4) around 5:30 PM and need to unplug by 8:30 PM the same day, so that’s all happening tomorrow. I’m aiming to get about 11.66 kWh into the battery during that window, and my charger can handle up to roughly 11.68 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "4",
+      "Arrival Time": "Day1_17:30",
+      "Expected Departure Time": "Day1_20:30",
+      "Target Energy (kWh)": 11.66,
+      "Max Power (kW)": 11.68,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 14,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 160) at 9:30 AM and need to unplug by 2:00 PM. I’m aiming to get about 10.5 kWh into the battery during that window, and my charger tops out around 4.9 kW. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time—so please keep V2G off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "160",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_14:00",
+      "Target Energy (kWh)": 10.5,
+      "Max Power (kW)": 4.9,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 15,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: I’ll be pulling in with my EV—ID 264—at 9:30 AM sharp, and I’ve gotta dash off again by 11:15 AM, so I won’t be around long. I need to top up to about 7.59 kWh during that window, and my charger can handle up to roughly 11.7 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on; V2G’s turned off for me. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "264",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_11:15",
+      "Target Energy (kWh)": 7.59,
+      "Max Power (kW)": 11.7,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 16,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 233) is rolling in at 8 a.m. sharp and I’ll be off again by 10:15 a.m. I need to top up with about 4.74 kWh during that window, and my charger can handle up to roughly 6.18 kW max. Oh, and I’d prefer not to do any V2G stuff—so please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "233",
+      "Arrival Time": "Day1_08:00",
+      "Expected Departure Time": "Day1_10:15",
+      "Target Energy (kWh)": 4.74,
+      "Max Power (kW)": 6.18,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 17,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in with my EV (ID 143) around 9:30 AM and need to head out again by 11:00 AM sharp. I’m looking to get about 8.78 kWh into the battery during that window, and my charger can handle up to roughly 12.28 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "143",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_11:00",
+      "Target Energy (kWh)": 8.78,
+      "Max Power (kW)": 12.28,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 18,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 8 a.m. sharp and need to scoot out by 8:45 a.m. My EV (ID 158) only needs a tiny top-up—about 1.47 kWh—but I’d appreciate it if you could charge it at up to 11.9 kW if possible. Oh, and please don’t use V2G; I’ve got the feature turned off. Thanks so much!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "158",
+      "Arrival Time": "Day1_08:00",
+      "Expected Departure Time": "Day1_08:45",
+      "Target Energy (kWh)": 1.47,
+      "Max Power (kW)": 11.9,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 19,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: my EV—ID 26—is rolling in at 12:30 PM and I’ll be out again by 1:15 PM, so it’s a pretty short stop. I only need about 1.36 kWh to top up, and the charger can push up to roughly 12.37 kW if needed. Oh, and feel free to use V2G—I’m totally okay with discharging if it helps balance the grid. Thanks!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "26",
+      "Arrival Time": "Day1_12:30",
+      "Expected Departure Time": "Day1_13:15",
+      "Target Energy (kWh)": 1.36,
+      "Max Power (kW)": 12.37,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 20,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 265—is rolling in tomorrow at 5:45 PM and I’ll be heading out again tomorrow at 7:00 PM sharp, so I’ve only got about an hour and fifteen minutes plugged in. I need to top up with roughly 7.58 kWh during that window, and my charger can handle up to around 12.4 kW max. Oh, and just so you know—I’m not signing up for any V2G stuff; the V2G flag’s set to zero, so please don’t pull power back from my car. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "265",
+      "Arrival Time": "Day1_17:45",
+      "Expected Departure Time": "Day1_19:00",
+      "Target Energy (kWh)": 7.58,
+      "Max Power (kW)": 12.4,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 21,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 1:45 PM sharp, and I’ve gotta dash again by 2:00 PM, so it’s a super short stop. My EV ID is 104, and I only need a tiny top-up—about 0.42 kWh should do it. My charger can handle up to roughly 6.77 kW, but no V2G, please; I’d rather not send power back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "104",
+      "Arrival Time": "Day1_13:45",
+      "Expected Departure Time": "Day1_14:00",
+      "Target Energy (kWh)": 0.42,
+      "Max Power (kW)": 6.77,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 22,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 49—is rolling in tomorrow at 7 a.m., and I’ll be heading out again tomorrow at 12:15 p.m., so I’ve got about five hours plugged in. I’m aiming to top up with roughly 16.97 kWh during that window, and my charger can handle up to around 7 kW max. Oh, and just so you know—I don’t want any V2G action going on; please keep it one-way charging only (V2G flag is 0). Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "49",
+      "Arrival Time": "Day1_07:00",
+      "Expected Departure Time": "Day1_12:15",
+      "Target Energy (kWh)": 16.97,
+      "Max Power (kW)": 7.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 23,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 171—should be plugging in around tomorrow 18:30 and I’ll be heading out again by tomorrow 22:00, so I’ve got about three and a half hours to juice up. I’m aiming to get roughly 9.42 kWh into the battery during that window, and my charger can handle up to about 6.49 kW max. Oh, and just so you know—I’ve got V2G turned off, so please don’t pull any power back from me; I’d rather not discharge while parked. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "171",
+      "Arrival Time": "Day1_18:30",
+      "Expected Departure Time": "Day1_22:00",
+      "Target Energy (kWh)": 9.42,
+      "Max Power (kW)": 6.49,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 24,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: I’ll be plugging in my EV—ID 185—around 4:15 PM, and I’ll need to unplug by 5:45 PM sharp. I’m aiming to get about 6.8 kWh into the battery during that window, and my charger can handle up to roughly 11.8 kW max. Oh, and I’m totally fine with V2G—if you need to pull a bit of juice back from me during that time, go right ahead! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "185",
+      "Arrival Time": "Day1_16:15",
+      "Expected Departure Time": "Day1_17:45",
+      "Target Energy (kWh)": 6.8,
+      "Max Power (kW)": 11.8,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 25,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 11 a.m. and need to dash off again by noon, so I’ve only got about an hour. My EV ID is 156, and I’m looking to top up with roughly 3.56 kWh during that window. My charger can handle up to about 11.54 kW max, but no V2G stuff, please—I’d rather not send power back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "156",
+      "Arrival Time": "Day1_11:00",
+      "Expected Departure Time": "Day1_12:00",
+      "Target Energy (kWh)": 3.56,
+      "Max Power (kW)": 11.54,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 26,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 159) at 8:15 AM sharp and need to unplug by 9:00 AM, so it’s a pretty tight window. I only need about 1.3 kWh to top up—nothing crazy—and my charger can handle up to roughly 12 kW max. Oh, and just so you know, I’ve got V2G turned off, so please don’t draw any power back from me. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "159",
+      "Arrival Time": "Day1_08:15",
+      "Expected Departure Time": "Day1_09:00",
+      "Target Energy (kWh)": 1.3,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 27,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 269. I’ll be plugging in tomorrow at 09:15, and I’ve gotta unplug by 12:30 the same day, so that’s all happening tomorrow. I need to get about 14.96 kWh into the battery by then, and my charger can handle up to roughly 11.38 kW max. Oh, and I’m totally cool with V2G—go ahead and use my car to feed power back if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "269",
+      "Arrival Time": "Day1_09:15",
+      "Expected Departure Time": "Day1_12:30",
+      "Target Energy (kWh)": 14.96,
+      "Max Power (kW)": 11.38,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 28,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 296. I’ll be plugging in tomorrow at 7 p.m., and I’ve gotta head out again tomorrow at 8:45 p.m., so I only need a short window. I’m looking to top up by about 4.47 kWh, and my charger can handle up to roughly 6.5 kW max. Oh, and just so you know—I don’t want any V2G stuff enabled; keep it one-way charging only, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "296",
+      "Arrival Time": "Day1_19:00",
+      "Expected Departure Time": "Day1_20:45",
+      "Target Energy (kWh)": 4.47,
+      "Max Power (kW)": 6.5,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 29,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 10:15 AM and need to leave by 11:45 AM, so I’ve only got about an hour and a half. My EV ID is 34, and I’m looking to charge up just 3.38 kWh—nothing too crazy. Oh, and my max charging power is roughly 5.77 kW. Also, please note I don’t allow V2G, so no discharging from my car, thanks!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "34",
+      "Arrival Time": "Day1_10:15",
+      "Expected Departure Time": "Day1_11:45",
+      "Target Energy (kWh)": 3.38,
+      "Max Power (kW)": 5.77,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 30,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 227—is rolling in tomorrow at 4:45 PM and I’ll be heading out again tomorrow at 6:15 PM, so I’ve only got about an hour and a half plugged in. I need to top up with roughly 6.4 kWh during that window, and my charger can handle up to around 11.8 kW max. Oh, and just so you know—I don’t want any V2G stuff happening; please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "227",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_18:15",
+      "Target Energy (kWh)": 6.4,
+      "Max Power (kW)": 11.8,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 31,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID number 6) is rolling in at 5 p.m. sharp and I’ll be pulling out again at 7 p.m. same day, so it’s all happening tomorrow. I need to top up with about 5 kWh—well, technically 4.998, but let’s just call it 5 for simplicity. My charger can handle up to roughly 6.25 kW max, so nothing too crazy. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time—V2G’s turned off, so please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "6",
+      "Arrival Time": "Day1_17:00",
+      "Expected Departure Time": "Day1_19:00",
+      "Target Energy (kWh)": 5.0,
+      "Max Power (kW)": 6.25,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 32,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: I’ll be pulling in around noon sharp—yep, tomorrow at 12:00—and I’ve gotta dash by 1:15 PM, so that’s still tomorrow afternoon. My EV ID is 78, and I’m looking to top up with about 4.96 kWh during that window. My charger can handle up to roughly 12.06 kW max, so nothing too crazy. Oh, and just so you know—I don’t want any V2G stuff going on; keep it one-way charging only (V2G flag is 0). Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "78",
+      "Arrival Time": "Day1_12:00",
+      "Expected Departure Time": "Day1_13:15",
+      "Target Energy (kWh)": 4.96,
+      "Max Power (kW)": 12.06,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 33,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 63) around 11:15 AM and need to unplug by 4:15 PM the same day, so that’s all happening tomorrow. I’m looking to get about 15.29 kWh into the battery during that window, and my charger can handle up to roughly 6.13 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on; V2G is turned off for this session. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "63",
+      "Arrival Time": "Day1_11:15",
+      "Expected Departure Time": "Day1_16:15",
+      "Target Energy (kWh)": 15.29,
+      "Max Power (kW)": 6.13,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 34,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 153. I’ll be plugging in tomorrow at 11:00 AM and heading out again the same day at 2:45 PM, so I’ve got about three and three-quarter hours to charge. I’m aiming to top up with roughly 19.6 kWh, and my charger can handle up to around 11.18 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "153",
+      "Arrival Time": "Day1_11:00",
+      "Expected Departure Time": "Day1_14:45",
+      "Target Energy (kWh)": 19.6,
+      "Max Power (kW)": 11.18,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 35,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 230. I’ll be plugging in tomorrow at 6:30 PM, and I won’t be leaving until the next day at 3:45 AM, so that’s plenty of time overnight. I need to get about 21.37 kWh into the battery by then, and my charger tops out at roughly 6.55 kW. Oh, and just so you know—I’ve got V2G turned off, so please don’t pull any power back from me. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "230",
+      "Arrival Time": "Day1_18:30",
+      "Expected Departure Time": "Day2_03:45",
+      "Target Energy (kWh)": 21.37,
+      "Max Power (kW)": 6.55,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 36,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: my EV—ID 36—is rolling in at 4:45 PM and I’ll be off again by 5:30 PM, so it’s just a short stop. I only need about 1.0 kWh to top up, and my charger can handle up to roughly 11.3 kW. Oh, and I’m totally fine with V2G—if you need to draw a bit back, go ahead! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "36",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_17:30",
+      "Target Energy (kWh)": 1.0,
+      "Max Power (kW)": 11.3,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 37,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 11 a.m. sharp and heading out again by noon, so I’ve only got about an hour. My EV ID is 52, and I need to top up with roughly 4.9 kWh during that window. The charger can handle up to around 12.4 kW max, but please note—I don’t allow V2G, so no discharging from my battery, thanks! Appreciate you fitting me in!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "52",
+      "Arrival Time": "Day1_11:00",
+      "Expected Departure Time": "Day1_12:00",
+      "Target Energy (kWh)": 4.9,
+      "Max Power (kW)": 12.4,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 38,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 194. I’ll be plugging in tomorrow at 13:45, and I’ll need to unplug by 19:00 the same day, so that’s still tomorrow. I’m aiming to get about 15.14 kWh into the battery by then, and my charger can handle up to roughly 6.07 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "194",
+      "Arrival Time": "Day1_13:45",
+      "Expected Departure Time": "Day1_19:00",
+      "Target Energy (kWh)": 15.14,
+      "Max Power (kW)": 6.07,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 39,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there, VPP control center! Just a quick heads-up—my EV, ID number 86, is rolling in tomorrow at 9 a.m. sharp and I’ll be out the door again tomorrow at 10:15 a.m., so it’s just a short stop. I need to top up with about 4.13 kWh during that window, and my charger can handle up to roughly 11.07 kW. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "86",
+      "Arrival Time": "Day1_09:00",
+      "Expected Departure Time": "Day1_10:15",
+      "Target Energy (kWh)": 4.13,
+      "Max Power (kW)": 11.07,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 40,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 223. I’ll be plugging in tomorrow at 1:45 PM and heading out again the same day at 7:00 PM, so I’ve got a solid window of about five and a half hours. I need to get around 13.3 kWh into the battery by then, and my charger tops out at roughly 5.87 kW. Oh, and just so you know—I don’t want any V2G stuff happening; keep it one-way charging only, please. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "223",
+      "Arrival Time": "Day1_13:45",
+      "Expected Departure Time": "Day1_19:00",
+      "Target Energy (kWh)": 13.3,
+      "Max Power (kW)": 5.87,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 41,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 97) around 11:30 AM and need to head out again by 1:00 PM, so I’ve only got about an hour and a half. I’m looking to get roughly 6.5 kWh into the battery during that window, and my charger can handle up to about 11.8 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff happening; V2G is turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "97",
+      "Arrival Time": "Day1_11:30",
+      "Expected Departure Time": "Day1_13:00",
+      "Target Energy (kWh)": 6.5,
+      "Max Power (kW)": 11.8,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 42,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 141) around 6 p.m. and need to unplug by 9:30 p.m. sharp. I’m aiming to get about 9.75 kWh into the battery during that window, and my charger tops out at roughly 6.06 kW. Oh, and just so you know—I don’t want any vehicle-to-grid stuff happening; V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "141",
+      "Arrival Time": "Day1_18:00",
+      "Expected Departure Time": "Day1_21:30",
+      "Target Energy (kWh)": 9.75,
+      "Max Power (kW)": 6.06,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 43,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 98) will be pulling in at 3:30 PM and heading out again at 4:15 PM, so I’ll only have about 45 minutes plugged in. I need to top up with roughly 3.65 kWh during that window, and my charger can handle up to around 12.08 kW max. Oh, and just so you know—I’ve got V2G turned off, so please don’t draw any power back from the car. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "98",
+      "Arrival Time": "Day1_15:30",
+      "Expected Departure Time": "Day1_16:15",
+      "Target Energy (kWh)": 3.65,
+      "Max Power (kW)": 12.08,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 44,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 124) around 10:45 AM and need to head out again by 12:15 PM, so I’ve only got about an hour and a half. I’m looking to get roughly 7.5 kWh into the battery during that window, and my charger can handle up to 12 kW, so feel free to push it if needed. Oh, and I’m totally cool with V2G—go ahead and use my battery however it helps the grid! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "124",
+      "Arrival Time": "Day1_10:45",
+      "Expected Departure Time": "Day1_12:15",
+      "Target Energy (kWh)": 7.5,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 45,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 9:30 AM sharp with my EV (ID 53), and I’ve gotta dash off again by 10:15 AM, so it’s a pretty tight window. I only need about 2.83 kWh to top up, and my charger can handle up to roughly 12.5 kW. Oh, and just so you know—no V2G, please; I’d rather not discharge back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "53",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_10:15",
+      "Target Energy (kWh)": 2.83,
+      "Max Power (kW)": 12.5,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 46,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note for tomorrow’s charging plan—my EV (ID number 2) will be pulling in tomorrow at 6 p.m. sharp and I’ll be heading out again the same day at 11:45 p.m., so I’ve got about five and three-quarter hours to juice up. I’m aiming to get around 15.4 kWh into the battery by then, and my charger tops out at roughly 5.57 kW. Oh, and just so you know—I don’t want any V2G stuff happening; keep it one-way charging only, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "2",
+      "Arrival Time": "Day1_18:00",
+      "Expected Departure Time": "Day1_23:45",
+      "Target Energy (kWh)": 15.4,
+      "Max Power (kW)": 5.57,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 47,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note for tomorrow’s charging plan—my EV, ID 272, should be plugging in around 3 p.m. tomorrow and I’ll be heading out again at 5 p.m. the same day, so it’s all happening within a two-hour window. I’m looking to get about 11.75 kWh into the battery by then, and my charger can handle up to roughly 12.25 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging back to the grid, please. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "272",
+      "Arrival Time": "Day1_15:00",
+      "Expected Departure Time": "Day1_17:00",
+      "Target Energy (kWh)": 11.75,
+      "Max Power (kW)": 12.25,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 48,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: my EV—ID 66—is rolling in at 7:30 PM and I’ll be out the door again by 8:00 PM sharp. I only need a tiny top-up—about 0.26 kWh—so nothing crazy. My charger can handle up to roughly 11.6 kW, but no V2G, please; I’ve got that turned off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "66",
+      "Arrival Time": "Day1_19:30",
+      "Expected Departure Time": "Day1_20:00",
+      "Target Energy (kWh)": 0.26,
+      "Max Power (kW)": 11.6,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 49,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID number 8) around 4:45 PM and need to unplug by 6:15 PM sharp. I’m looking to top up with about 7.87 kWh, and my charger can handle up to roughly 12.36 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on, so please keep V2G turned off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "8",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_18:15",
+      "Target Energy (kWh)": 7.87,
+      "Max Power (kW)": 12.36,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 50,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in with my EV (ID 260) at 9:45 AM sharp and heading out again at 10:45 AM, so I’ve only got about an hour. I need to top up with roughly 5.2 kWh during that window, and my charger can handle up to around 12.1 kW. Oh, and just so you know—I don’t want any vehicle-to-grid stuff happening; V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "260",
+      "Arrival Time": "Day1_09:45",
+      "Expected Departure Time": "Day1_10:45",
+      "Target Energy (kWh)": 5.2,
+      "Max Power (kW)": 12.1,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 51,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 149) around 5 p.m. and need to unplug by 7:15 p.m. sharp. I’m aiming to get about 6.1 kWh into the battery during that window, and my charger can handle up to roughly 6.7 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "149",
+      "Arrival Time": "Day1_17:00",
+      "Expected Departure Time": "Day1_19:15",
+      "Target Energy (kWh)": 6.1,
+      "Max Power (kW)": 6.7,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 52,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there, VPP control center! Just a quick heads-up—my EV, ID 263, is rolling in tomorrow at 5 a.m. sharp and I’ll be pulling out again tomorrow at 8 a.m., so I’ve only got a three-hour window. I need to top up with about 7.05 kWh during that time, and my charger can handle up to roughly 11.4 kW. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "263",
+      "Arrival Time": "Day1_05:00",
+      "Expected Departure Time": "Day1_08:00",
+      "Target Energy (kWh)": 7.05,
+      "Max Power (kW)": 11.4,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 53,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV, ID number 242, should be pulling in around 11:45 AM. I’ll only be parked until about 1:30 PM, so it’s a pretty short window. I need to get roughly 6.88 kWh into the battery during that time, and my charger can handle up to nearly 11.86 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "242",
+      "Arrival Time": "Day1_11:45",
+      "Expected Departure Time": "Day1_13:30",
+      "Target Energy (kWh)": 6.88,
+      "Max Power (kW)": 11.86,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 54,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 67) around 6 p.m. and need to unplug by 7:30 p.m., so that’s just an hour and a half window. I’m aiming to get about 5.95 kWh into the battery during that time, and my charger can handle up to roughly 12.14 kW. Oh, and feel free to use V2G if needed—I’ve got the flag on, so you’re good to draw power back if it helps balance the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "67",
+      "Arrival Time": "Day1_18:00",
+      "Expected Departure Time": "Day1_19:30",
+      "Target Energy (kWh)": 5.95,
+      "Max Power (kW)": 12.14,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 55,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV, ID 154, will be plugging in at 08:30 AM sharp and I’ll need to unplug by 09:00 AM, so it’s just a short half-hour window. I’m aiming to top up with about 2.54 kWh, and my charger can handle up to roughly 11.52 kW max. Oh, and I’d prefer not to do any V2G stuff—so please keep that disabled (V2G flag is 0). Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "154",
+      "Arrival Time": "Day1_08:30",
+      "Expected Departure Time": "Day1_09:00",
+      "Target Energy (kWh)": 2.54,
+      "Max Power (kW)": 11.52,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 56,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in with my EV (ID 103) at 8 a.m. sharp and need to scoot off by 9:30 a.m. I’m looking to top up with about 4.35 kWh during that window, and my charger can handle up to roughly 6.9 kW max. Oh, and just so you know, I’d rather not do any vehicle-to-grid stuff—V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "103",
+      "Arrival Time": "Day1_08:00",
+      "Expected Departure Time": "Day1_09:30",
+      "Target Energy (kWh)": 4.35,
+      "Max Power (kW)": 6.9,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 57,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 200) around 6 p.m. and need to unplug by 7:30 p.m. sharp. I’m aiming to get about 7.4 kWh into the battery during that window, and my charger can handle up to roughly 11.8 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "200",
+      "Arrival Time": "Day1_18:00",
+      "Expected Departure Time": "Day1_19:30",
+      "Target Energy (kWh)": 7.4,
+      "Max Power (kW)": 11.8,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 58,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 221. I’ll be plugging in tomorrow at 8:45 AM and need to head out again by 10:00 AM, so I’ve only got about an hour and fifteen minutes. I’m looking to top up with roughly 2.36 kWh during that window, and my charger can handle up to around 11.77 kW. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "221",
+      "Arrival Time": "Day1_08:45",
+      "Expected Departure Time": "Day1_10:00",
+      "Target Energy (kWh)": 2.36,
+      "Max Power (kW)": 11.77,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 59,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 167) around 2:15 PM and need to unplug by 4:30 PM the same day, so that’s still “tomorrow” for scheduling purposes. I’m looking to charge up about 13.1 kWh total, and my charger can handle a max of roughly 12.08 kW. Oh, and I’d prefer not to do any V2G stuff this time—so please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "167",
+      "Arrival Time": "Day1_14:15",
+      "Expected Departure Time": "Day1_16:30",
+      "Target Energy (kWh)": 13.1,
+      "Max Power (kW)": 12.08,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 60,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 144—should be plugging in tomorrow at 6:15 PM, and I’ll be heading out again the next day (so that’s the day after tomorrow) at 12:30 AM. I’m aiming to get about 20.44 kWh into the battery by then, and my charger can handle up to roughly 6.92 kW max. Oh, and I’m totally cool with V2G—if you need to draw a bit back during peak times, go ahead! Just make sure I hit that target before I leave. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "144",
+      "Arrival Time": "Day1_18:15",
+      "Expected Departure Time": "Day2_00:30",
+      "Target Energy (kWh)": 20.44,
+      "Max Power (kW)": 6.92,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 61,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 11 a.m. sharp and heading out again by 12:15 p.m., so I’ve only got about an hour and fifteen minutes to charge. My EV ID is 120, and I’m aiming to top up with roughly 1.71 kWh. My charger can handle up to around 6.14 kW max, but just so you know, I’ve got V2G turned off—no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "120",
+      "Arrival Time": "Day1_11:00",
+      "Expected Departure Time": "Day1_12:15",
+      "Target Energy (kWh)": 1.71,
+      "Max Power (kW)": 6.14,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 62,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 201) around 4:15 PM and need to unplug by 5:15 PM sharp. I’m aiming to get about 5.47 kWh into the battery during that hour, and my charger can handle up to roughly 12 kW max. Oh, and by the way, I’d prefer not to do any V2G stuff—so please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "201",
+      "Arrival Time": "Day1_16:15",
+      "Expected Departure Time": "Day1_17:15",
+      "Target Energy (kWh)": 5.47,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 63,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: I’ll be plugging in my EV—ID number 1—bright and early at 6 a.m. I’ve gotta head out again by 8 a.m., so I only need a short window. I’m looking to get about 8.57 kWh into the battery, and my charger can handle up to roughly 12.7 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff happening; V2G is turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "1",
+      "Arrival Time": "Day1_06:00",
+      "Expected Departure Time": "Day1_08:00",
+      "Target Energy (kWh)": 8.57,
+      "Max Power (kW)": 12.7,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 64,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there, VPP control center! Just a quick heads-up—my EV (ID 40) will be plugging in tomorrow at 11:15 AM and I’ll need to unplug by 13:45 PM the same day, so that’s still tomorrow. I’m looking to get about 5.44 kWh into the battery during that window, and my charger can handle up to roughly 4.95 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "40",
+      "Arrival Time": "Day1_11:15",
+      "Expected Departure Time": "Day1_13:45",
+      "Target Energy (kWh)": 5.44,
+      "Max Power (kW)": 4.95,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 65,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 283. I’ll be plugging in tomorrow at 3 p.m., and I need to head out again tomorrow at 9:45 p.m., so I’ve got about six and three-quarter hours to charge. I’m aiming to get around 10.5 kWh into the battery by then, and my charger tops out at roughly 3.88 kW. Oh, and just so you know—I don’t want any vehicle-to-grid stuff happening; V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "283",
+      "Arrival Time": "Day1_15:00",
+      "Expected Departure Time": "Day1_21:45",
+      "Target Energy (kWh)": 10.5,
+      "Max Power (kW)": 3.88,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 66,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 228. I’ll be plugging in tomorrow at 9:30 AM and heading out again tomorrow at 4:30 PM, so I’ve got a solid seven-hour window. I need to get about 30.23 kWh into the battery by then, and my charger can handle up to roughly 9.44 kW max. Oh, and I’m totally cool with V2G—feel free to draw power back if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "228",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_16:30",
+      "Target Energy (kWh)": 30.23,
+      "Max Power (kW)": 9.44,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 67,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 35) around 7:15 AM and need to head out by 9:00 AM sharp. I only need a small top-up—about 2.32 kWh should do it—and my charger can handle up to roughly 6.74 kW max. Oh, and just so you know, I’d prefer not to use V2G; keep the power flowing in only, please. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "35",
+      "Arrival Time": "Day1_07:15",
+      "Expected Departure Time": "Day1_09:00",
+      "Target Energy (kWh)": 2.32,
+      "Max Power (kW)": 6.74,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 68,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 281) around 6:45 PM. I’m only staying till about 9:15 PM the same day, so it’s all happening tomorrow—no overnight stay. I need to top up by roughly 4.89 kWh, and my charger can handle up to about 6.27 kW max. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time, so please keep V2G off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "281",
+      "Arrival Time": "Day1_18:45",
+      "Expected Departure Time": "Day1_21:15",
+      "Target Energy (kWh)": 4.89,
+      "Max Power (kW)": 6.27,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 69,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 207) will be plugging in at 8:45 AM and I’ll need to unplug by 11:15 AM, so that’s all happening tomorrow morning. I’m aiming to get about 7.09 kWh into the battery during that window, and my charger can handle up to roughly 6.92 kW max. Oh, and I’m totally fine with V2G—if you need to pull a bit back from me, go ahead! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "207",
+      "Arrival Time": "Day1_08:45",
+      "Expected Departure Time": "Day1_11:15",
+      "Target Energy (kWh)": 7.09,
+      "Max Power (kW)": 6.92,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 70,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 13) will be plugging in at 5:15 PM and I’ll need to unplug by 7:15 PM sharp. I’m aiming to get about 9.97 kWh into the battery during that window, and my charger can handle up to roughly 12.09 kW. Oh, and I’m totally cool with V2G—if you need to draw a bit back, go ahead! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "13",
+      "Arrival Time": "Day1_17:15",
+      "Expected Departure Time": "Day1_19:15",
+      "Target Energy (kWh)": 9.97,
+      "Max Power (kW)": 12.09,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 71,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 299—is rolling in tomorrow at 3:30 PM and I’ll be heading out again tomorrow at 5:15 PM, so I’ve only got about an hour and 45 minutes plugged in. I need to top up with roughly 6.86 kWh during that window, and my charger can handle up to around 11.63 kW max. Oh, and just so you know—I’m not doing V2G this time, so please keep the power flowing in only (V2G flag is off). Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "299",
+      "Arrival Time": "Day1_15:30",
+      "Expected Departure Time": "Day1_17:15",
+      "Target Energy (kWh)": 6.86,
+      "Max Power (kW)": 11.63,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 72,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 3 p.m. and need to leave by 6:30 p.m. My EV ID is 164, and I’m looking to top up with about 11.4 kWh during that window. My charger can handle up to roughly 7.4 kW max, so nothing too crazy. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time—V2G’s turned off, so please keep it one-way charging only. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "164",
+      "Arrival Time": "Day1_15:00",
+      "Expected Departure Time": "Day1_18:30",
+      "Target Energy (kWh)": 11.4,
+      "Max Power (kW)": 7.4,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 73,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 15) around 6:15 a.m. and need to head out by 8:30 a.m., so I’ve only got a couple of hours. I’m looking to get about 9.2 kWh into the battery during that window, and my charger can handle up to roughly 11 kW max. Oh, and just so you know—no V2G, please; I’d rather not send power back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "15",
+      "Arrival Time": "Day1_06:15",
+      "Expected Departure Time": "Day1_08:30",
+      "Target Energy (kWh)": 9.2,
+      "Max Power (kW)": 11.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 74,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 112) at 4:30 PM sharp and need to unplug by 5:30 PM the same day, so it’s all happening tomorrow afternoon. I only need about 3 kWh—well, precisely 2.99 kWh—to top up, and my charger can handle up to roughly 12.4 kW max. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time, so please keep V2G off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "112",
+      "Arrival Time": "Day1_16:30",
+      "Expected Departure Time": "Day1_17:30",
+      "Target Energy (kWh)": 2.99,
+      "Max Power (kW)": 12.4,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 75,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 11:30 AM and need to leave by 4:15 PM. My EV ID is 276, and I’m looking to top up with about 15.86 kWh during that window. My charger maxes out at roughly 6.7 kW, so nothing too crazy. Oh, and I’d prefer not to do any vehicle-to-grid stuff—V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "276",
+      "Arrival Time": "Day1_11:30",
+      "Expected Departure Time": "Day1_16:15",
+      "Target Energy (kWh)": 15.86,
+      "Max Power (kW)": 6.7,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 76,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 289. I’ll be plugging in tomorrow at 6:30 PM, and I’ll need to unplug by 8:15 PM the same day, so it’s all happening tomorrow evening. I’m looking to charge up about 3.52 kWh, and my charger can handle a max of roughly 7.06 kW. Oh, and just so you know—I don’t want any V2G stuff enabled; keep it one-way charging only, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "289",
+      "Arrival Time": "Day1_18:30",
+      "Expected Departure Time": "Day1_20:15",
+      "Target Energy (kWh)": 3.52,
+      "Max Power (kW)": 7.06,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 77,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 62) around 8:15 AM and need to unplug by 11:15 AM, so that’s a solid three-hour window. I’m aiming to get about 15.2 kWh into the battery during that time, and my charger can handle up to roughly 12 kW max. Oh, and just so you know—no V2G, please; I’d rather not send power back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "62",
+      "Arrival Time": "Day1_08:15",
+      "Expected Departure Time": "Day1_11:15",
+      "Target Energy (kWh)": 15.2,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 78,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note for tomorrow’s charging plan—my EV (ID 234) will be pulling in tomorrow at 7:30 AM sharp and heading out again tomorrow at 9:15 AM. I’ll need to top up with about 9.58 kWh by then, and my charger can handle up to roughly 11.36 kW max. Oh, and just so you know—I’ve got V2G turned off, so no discharging from my car, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "234",
+      "Arrival Time": "Day1_07:30",
+      "Expected Departure Time": "Day1_09:15",
+      "Target Energy (kWh)": 9.58,
+      "Max Power (kW)": 11.36,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 79,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 152) around 7:45 PM and heading out again by 10:30 PM the same night, so it’s all happening tomorrow. I’m aiming to get about 6.07 kWh into the battery during that window, and my charger can handle up to roughly 12.63 kW. Oh, and I’m totally cool with V2G—feel free to draw power back if needed. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "152",
+      "Arrival Time": "Day1_19:45",
+      "Expected Departure Time": "Day1_22:30",
+      "Target Energy (kWh)": 6.07,
+      "Max Power (kW)": 12.63,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 80,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 10) around 7:15 PM and need to unplug by 10:45 PM the same night, so it’s all happening tomorrow evening. I’m aiming to get about 19.5 kWh into the battery, and my charger tops out at roughly 11.76 kW. Oh, and I’d prefer not to do any vehicle-to-grid stuff this time—V2G is off the table. Thanks a bunch for managing the charge!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "10",
+      "Arrival Time": "Day1_19:15",
+      "Expected Departure Time": "Day1_22:45",
+      "Target Energy (kWh)": 19.5,
+      "Max Power (kW)": 11.76,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 81,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 119) around 2:45 PM and need to unplug by 4:45 PM sharp. I’m aiming to get about 9.3 kWh into the battery during that window, and my charger can handle up to roughly 11.8 kW max. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on, so please keep V2G turned off. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "119",
+      "Arrival Time": "Day1_14:45",
+      "Expected Departure Time": "Day1_16:45",
+      "Target Energy (kWh)": 9.3,
+      "Max Power (kW)": 11.8,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 82,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 48—is rolling in tomorrow at 11:15 AM and I’ll be heading out again tomorrow at 3:45 PM, so I’ve got a solid window there. I need to top up by about 12.83 kWh, and my charger can handle up to roughly 6.52 kW max. Oh, and just so you know—I don’t want any V2G stuff enabled; keep it one-way charging only, please. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "48",
+      "Arrival Time": "Day1_11:15",
+      "Expected Departure Time": "Day1_15:45",
+      "Target Energy (kWh)": 12.83,
+      "Max Power (kW)": 6.52,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 83,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in at 13:00 sharp and gotta dash again by 13:30, so it’s a super short window. My EV ID is 122, and I only need a tiny top-up—about 0.24 kWh should do it. My charger can handle up to roughly 12.14 kW, but no V2G stuff, please; the V2G flag’s set to 0. Thanks a bunch—really appreciate you squeezing me in!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "122",
+      "Arrival Time": "Day1_13:00",
+      "Expected Departure Time": "Day1_13:30",
+      "Target Energy (kWh)": 0.24,
+      "Max Power (kW)": 12.14,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 84,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 84) around 8 a.m. and need to unplug by 10:30 a.m. sharp. I’m aiming to get about 6.8 kWh into the battery by then, and my charger can handle up to roughly 6.1 kW max. Oh, and feel free to use V2G if needed—I’ve got it enabled, so go ahead and draw from the battery if the grid’s stressed. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "84",
+      "Arrival Time": "Day1_08:00",
+      "Expected Departure Time": "Day1_10:30",
+      "Target Energy (kWh)": 6.8,
+      "Max Power (kW)": 6.1,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 85,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 202. I’ll be plugging in tomorrow at 3:45 PM and need to head out again by 7:30 PM the same day, so it’s all happening tomorrow. I’m aiming to get about 10.88 kWh into the battery during that window. My charger can handle up to roughly 7 kW max, and yeah—I’m totally cool with V2G, so feel free to draw power back if needed. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "202",
+      "Arrival Time": "Day1_15:45",
+      "Expected Departure Time": "Day1_19:30",
+      "Target Energy (kWh)": 10.88,
+      "Max Power (kW)": 7.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 86,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow: I’ll be pulling in with my EV—ID 110—at 10:45 AM sharp, and I’ve only got an hour, so I’ll need to be out by 11:45 AM. I’m looking to top up with about 3.64 kWh, and my charger can handle up to roughly 12 kW. Oh, and just so you know—I don’t want any vehicle-to-grid stuff going on; V2G’s turned off on my end. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "110",
+      "Arrival Time": "Day1_10:45",
+      "Expected Departure Time": "Day1_11:45",
+      "Target Energy (kWh)": 3.64,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 87,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note for tomorrow’s charging plan—my EV, ID 205, should be plugging in around **tomorrow 12:30 PM**, and I’ll need it fully charged by **tomorrow 3:15 PM**. I’m looking to add about **9.07 kWh** of energy, and my charger can handle up to roughly **10.46 kW** max. Oh, and just so you know—I’ve got **V2G turned off**, so please don’t draw any power back from my car. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "205",
+      "Arrival Time": "Day1_12:30",
+      "Expected Departure Time": "Day1_15:15",
+      "Target Energy (kWh)": 9.07,
+      "Max Power (kW)": 10.46,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 88,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 135—is rolling in tomorrow at 9:45 PM and I’ll be heading out again pretty soon after, at 11:00 PM sharp. I only need a top-up of about 5.24 kWh, nothing crazy. My charger can handle up to roughly 11.6 kW max, so that’s the ceiling. Oh, and just so you know—I’ve got V2G turned off, so please don’t pull any power back from me; I’d rather keep what I charge. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "135",
+      "Arrival Time": "Day1_21:45",
+      "Expected Departure Time": "Day1_23:00",
+      "Target Energy (kWh)": 5.24,
+      "Max Power (kW)": 11.6,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 89,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my charging plan for tomorrow. My EV—ID 278—should be plugging in tomorrow at 4:45 PM, and I’ll need to unplug by 7:15 PM the same day, so it’s all happening tomorrow afternoon into early evening. I’m aiming to get about 7.85 kWh into the battery by then, and my charger can handle up to roughly 6.43 kW max. Oh, and just so you know—I’ve got V2G turned off, so please don’t draw any power back from my car. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "278",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_19:15",
+      "Target Energy (kWh)": 7.85,
+      "Max Power (kW)": 6.43,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 90,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID number 5) should be plugging in around 8:30 PM. I’ll need to top up to about 14 kWh, and I’m totally fine with V2G if you need to draw power back. My charger can handle up to roughly 6.2 kW max. Oh, and I’ll be heading out again at 1:30 AM the next morning—so that’s technically the day after tomorrow relative to arrival, but since it’s still within the overnight window, just know I won’t be gone before then. Thanks!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "5",
+      "Arrival Time": "Day1_20:30",
+      "Expected Departure Time": "Day2_01:30",
+      "Target Energy (kWh)": 14.0,
+      "Max Power (kW)": 6.2,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 91,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just wanted to drop a quick note about my EV—ID 287. I’ll be plugging in tomorrow at 4:45 PM and heading out again the same day at 7:15 PM, so I’ve got about two and a half hours to juice up. I need around 4.49 kWh by the time I leave, and my charger can handle up to roughly 6.55 kW. Oh, and I’m totally cool with V2G—if you need to pull a bit back from me during that window, go right ahead!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "287",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_19:15",
+      "Target Energy (kWh)": 4.49,
+      "Max Power (kW)": 6.55,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 92,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 73) around 6:15 PM and need to unplug by 7:30 PM sharp. I’m aiming to get about 5.13 kWh into the battery during that window, and my charger can handle up to roughly 11.6 kW. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "73",
+      "Arrival Time": "Day1_18:15",
+      "Expected Departure Time": "Day1_19:30",
+      "Target Energy (kWh)": 5.13,
+      "Max Power (kW)": 11.6,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 93,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 27) around 7:45 AM and need to unplug by 10:15 AM, so that’s all happening tomorrow morning. I’m aiming to get about 13.1 kWh into the battery during that window, and my charger can handle up to roughly 11.2 kW max. Oh, and I’m totally fine with V2G—go ahead and use my battery if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "27",
+      "Arrival Time": "Day1_07:45",
+      "Expected Departure Time": "Day1_10:15",
+      "Target Energy (kWh)": 13.1,
+      "Max Power (kW)": 11.2,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 94,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—my EV (ID 93) will be pulling in at 11:45 AM and heading out again at 1:30 PM, so I’ve only got about an hour and 45 minutes plugged in. I’m aiming to top up with roughly 5.16 kWh during that window, and my charger can handle up to around 6.26 kW max. Oh, and feel free to use V2G if needed—I’ve got the flag set to allow it! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "93",
+      "Arrival Time": "Day1_11:45",
+      "Expected Departure Time": "Day1_13:30",
+      "Target Energy (kWh)": 5.16,
+      "Max Power (kW)": 6.26,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 95,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be pulling in around 13:30 and need to dash off again by 14:15, so it’s a pretty tight window. My EV ID is 148, and I’m looking to top up with about 2.74 kWh during that time. The charger can handle up to roughly 12.47 kW, but please note—no V2G, okay? I’d rather not send power back to the grid; just a straightforward charge will do. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "148",
+      "Arrival Time": "Day1_13:30",
+      "Expected Departure Time": "Day1_14:15",
+      "Target Energy (kWh)": 2.74,
+      "Max Power (kW)": 12.47,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 96,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 14) around 3:15 PM and need to unplug by 4:45 PM, so it’s all happening within the same afternoon. I’m aiming to get about 8.6 kWh into the battery during that window, and my charger can handle up to roughly 12 kW max. Oh, and I’m totally cool with V2G—feel free to draw power back if needed! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "14",
+      "Arrival Time": "Day1_15:15",
+      "Expected Departure Time": "Day1_16:45",
+      "Target Energy (kWh)": 8.6,
+      "Max Power (kW)": 12.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 97,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 95) around 11:45 AM and need to unplug by 2:45 PM sharp. I’m looking to get about 9.03 kWh into the battery during that window, and my charger can handle up to roughly 7 kW max. Oh, and just so you know—no V2G for me; I’d rather not send power back to the grid. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "95",
+      "Arrival Time": "Day1_11:45",
+      "Expected Departure Time": "Day1_14:45",
+      "Target Energy (kWh)": 9.03,
+      "Max Power (kW)": 7.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 98,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 197) around 10:30 AM and need to unplug by 3:30 PM sharp. I’m aiming to get about 13.6 kWh into the battery during that window, and my charger tops out at roughly 5.95 kW. Oh, and just so you know—I’ve got V2G turned off, so no discharging, please! Thanks a bunch!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "197",
+      "Arrival Time": "Day1_10:30",
+      "Expected Departure Time": "Day1_15:30",
+      "Target Energy (kWh)": 13.6,
+      "Max Power (kW)": 5.95,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 99,
+    "split": "test",
+    "event_type": "CreateRequest",
+    "user_request": "Hey there! Just a quick heads-up for tomorrow—I’ll be plugging in my EV (ID 80) around 10:15 a.m. and need to unplug by noon, so that’s a tight window! I’m only looking to top up about 2.55 kWh, and my charger maxes out at roughly 6.2 kW. Oh, and I’d prefer not to do any vehicle-to-grid stuff—V2G’s turned off on my end. Thanks for fitting me in!",
+    "target_json": {
+      "RequestType": "CreateRequest",
+      "EV ID": "80",
+      "Arrival Time": "Day1_10:15",
+      "Expected Departure Time": "Day1_12:00",
+      "Target Energy (kWh)": 2.55,
+      "Max Power (kW)": 6.2,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 100,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "This is EV 285—I’m running ahead! Can I come in at 12:00 instead of 12:30? Leaving at 14:30 as scheduled. Also, since I’m V2G-enabled, let me know if you need extra discharge support.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "285",
+      "Arrival Time": "Day0_12:00",
+      "Expected Departure Time": "Day0_14:30",
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 101,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "This is EV 255. Got an urgent call—need to leave earlier. Can I arrive at 10:00 as planned but depart at 10:45 instead? Reduce target energy to 5.5 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "255",
+      "Arrival Time": "Day0_10:00",
+      "Expected Departure Time": "Day0_10:45",
+      "Target Energy (kWh)": 5.5
+    }
+  },
+  {
+    "index": 102,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey! EV 212. Just got word my flight’s delayed—I can stay longer. Push departure to 17:30, and increase target energy to 18 kWh if possible.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "212",
+      "Expected Departure Time": "Day0_17:30",
+      "Target Energy (kWh)": 18
+    }
+  },
+  {
+    "index": 103,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 213—quick update. My lunch ran short, so I’ll arrive at 13:30 instead of 13:45. No other changes needed.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "213",
+      "Arrival Time": "Day0_13:30"
+    }
+  },
+  {
+    "index": 104,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 117—quick update for tomorrow. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 9:30 AM on July 31st, 2019. Also, I’m in a bit of a rush that day, so I’d like to leave by 11:45 AM instead of noon. Oh, and I don’t need as much charge as I thought—could you lower my target energy to 4.8 kWh? Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "117",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_11:45",
+      "Target Energy (kWh)": 4.8
+    }
+  },
+  {
+    "index": 105,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 197—I need to tweak my charging schedule a bit for today. I’m gonna arrive about 30 minutes earlier than planned, so please update my arrival time to 10:00 AM instead of 10:30 AM on July 31st, 2019. My departure time stays the same at 3:30 PM, and I still need that 13.6 kWh to be fully charged by then. No V2G stuff—just regular charging, please. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "197",
+      "Arrival Time": "Day0_10:00",
+      "Expected Departure Time": "Day0_15:30",
+      "Target Energy (kWh)": 13.6,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 106,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 167—I need to tweak my charging schedule a bit for tomorrow. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 13:55 instead of 14:15. Also, I’d like to bump up my target energy from around 13.1 kWh to 18 kWh—still well under the 35 kWh limit, so that should be fine. My departure time stays the same at 16:30, and I’m not using V2G, so no changes there. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "167",
+      "Arrival Time": "Day1_13:55",
+      "Expected Departure Time": "Day1_16:30",
+      "Target Energy (kWh)": 18.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 107,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 221 here. My meeting got rescheduled—can I come in at 09:15 instead? Still need to leave by 10:00 though.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "221",
+      "Arrival Time": "Day0_09:15",
+      "Expected Departure Time": "Day0_10:00"
+    }
+  },
+  {
+    "index": 108,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 3—I need to tweak my tomorrow's charging schedule a bit. I’ll actually be arriving about 15 minutes earlier than planned, so please update my expected arrival time to 10:45 AM on July 31st, 2019. Also, I won’t be staying as long—my departure’s now at noon sharp instead of 12:30 PM. Oh, and I’d like to bump up my target energy to 12 kWh if that’s possible. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "3",
+      "Arrival Time": "Day1_10:45",
+      "Expected Departure Time": "Day1_12:00",
+      "Target Energy (kWh)": 12.0
+    }
+  },
+  {
+    "index": 109,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "This is EV number 13. I’ll actually be arriving about 30 minutes earlier than planned tomorrow, so please update my expected arrival time to 16:45 instead of 17:15. Because of that, I’d also like to leave a bit sooner—can you move my departure time up to 18:45? Oh, and I don’t need quite as much charge as I originally requested; let’s lower the target energy to 8.5 kWh. Everything else stays the same—still happy to support V2G if needed! Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "13",
+      "Arrival Time": "Day1_16:45",
+      "Expected Departure Time": "Day1_18:45",
+      "Target Energy (kWh)": 8.5,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 110,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 132—I need to tweak my charging schedule a bit for today. I’m now expecting to arrive about 15 minutes later than originally planned, so please update my arrival time to 10:30 AM on July 31st, 2019. Because of that, I’ll also be leaving around 11:30 AM instead of 11:15 AM. Oh, and I’d like to increase my target energy to 25 kWh—my battery’s lower than I thought, and I’ll need a proper top-up before heading out. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "132",
+      "Arrival Time": "Day0_10:30",
+      "Expected Departure Time": "Day0_11:30",
+      "Target Energy (kWh)": 25
+    }
+  },
+  {
+    "index": 111,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey there, this is EV 168—I need to tweak my charging schedule  for tomorrow. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 18:55 instead of 19:15. Also, I’m planning to leave a little sooner—could you move my departure time up by 30 minutes to 20:15? Oh, and I don’t need quite as much charge as I first thought; let’s lower the target energy to 6.5 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "168",
+      "Arrival Time": "Day1_18:55",
+      "Expected Departure Time": "Day1_20:15",
+      "Target Energy (kWh)": 6.5
+    }
+  },
+  {
+    "index": 112,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 226 here. My appointment ended early—can I come at 10:00 instead? Keep departure at 15:15.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "226",
+      "Arrival Time": "Day0_10:00",
+      "Expected Departure Time": "Day0_15:15"
+    }
+  },
+  {
+    "index": 113,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 111—adjusting my plan this morning. I’ll actually be arriving about 30 minutes earlier than planned, so please update my arrival time to 9:45 AM on July 31st, 2019. My departure time stays the same at 12:15 PM, and I still only need around 10.1 kWh—no change there. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "111",
+      "Arrival Time": "Day0_09:45",
+      "Expected Departure Time": "Day0_12:15",
+      "Target Energy (kWh)": 10.1
+    }
+  },
+  {
+    "index": 114,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Morning! EV 207 here. The weather’s great, so I took a scenic route—running about 20 minutes late. New arrival: 09:05. Departure unchanged.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "207",
+      "Arrival Time": "Day0_09:05"
+    }
+  },
+  {
+    "index": 115,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 17. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 12:10 PM today. Also, I won’t be staying as long—I’m now planning to leave at 14:00 instead of 14:30. Oh, and I just realized I don’t need quite as much charge; could you lower my target energy to 5.5 kWh? Thanks a bunch—appreciate the help!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "17",
+      "Arrival Time": "Day0_12:10",
+      "Expected Departure Time": "Day0_14:00",
+      "Target Energy (kWh)": 5.5
+    }
+  },
+  {
+    "index": 116,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 243 speaking. I just realized I’ll be wrapping up work later—could you move my arrival to 14:30? Departure can stay at 16:30.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "243",
+      "Arrival Time": "Day0_14:30",
+      "Expected Departure Time": "Day0_16:30"
+    }
+  },
+  {
+    "index": 117,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 43—I need to tweak my charging schedule a bit. I’ll actually be arriving about 15 minutes earlier than planned today, so please update my expected arrival time to 11:30 AM on July 31st, 2019. Also, I won’t be staying as long—I’m now planning to leave at 1:15 PM instead of 1:30 PM. Oh, and I don’t need quite as much charge; let’s lower the target energy to 4.8 kWh. Thanks a bunch—appreciate the flexibility!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "43",
+      "Arrival Time": "Day0_11:30",
+      "Expected Departure Time": "Day0_13:15",
+      "Target Energy (kWh)": 4.8
+    }
+  },
+  {
+    "index": 118,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 139—I need to tweak my today's charging schedule a bit. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 08:10 AM. Also, I’m running a little short on battery, so I’d like to bump up my target energy from around 6.48 kWh to 12 kWh—still well under the 35 kWh limit, of course. My departure time stays the same at 10:45 AM, so I should have plenty of time to charge. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "139",
+      "Arrival Time": "Day0_08:10",
+      "Expected Departure Time": "Day0_10:45",
+      "Target Energy (kWh)": 12.0
+    }
+  },
+  {
+    "index": 119,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Uh, EV 209—I only needed a super quick top-up. 1 kWh is okay, change it.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "209",
+      "Target Energy (kWh)": 1
+    }
+  },
+  {
+    "index": 120,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 278. Got caught in a downpour—won’t arrive till 17:15. Please shift arrival to 17:15; departure moves to 19:45. Energy stays ~7.85 kWh, and still do not allow to V2G.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "278",
+      "Arrival Time": "Day0_17:15",
+      "Expected Departure Time": "Day0_19:45",
+      "Target Energy (kWh)": 7.85,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 121,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 152—I need to tweak my charging schedule a bit for tomorrow. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 19:15 instead of 19:45. Also, I won’t be staying as long—my departure time should now be 22:00, not 22:30. Oh, and I’ve realized I don’t need quite as much charge; you can lower my target energy to 5.2 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "152",
+      "Arrival Time": "Day1_19:15",
+      "Expected Departure Time": "Day1_22:00",
+      "Target Energy (kWh)": 5.2
+    }
+  },
+  {
+    "index": 122,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 142—I need to tweak my charging planfor today. I’ll actually be arriving about 30 minutes earlier than scheduled, so please update my expected arrival time to 15:15 instead of 15:45. Because of that, I can also leave a little sooner—let’s move my departure time up to 17:30. Oh, and I don’t need quite as much charge as I thought; you can lower my target energy to 10.5 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "142",
+      "Arrival Time": "Day0_15:15",
+      "Expected Departure Time": "Day0_17:30",
+      "Target Energy (kWh)": 10.5
+    }
+  },
+  {
+    "index": 123,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 145—I need to tweak my charging schedule for tomorrow. I’ll actually be arriving about 30 minutes earlier than planned, so please update my arrival time to 18:15 on July 31st, 2019. Also, I won’t be leaving as late—I’m now expecting to depart at 23:45 instead of 00:30 on August 1st. Oh, and I don’t need quite as much charge; let’s lower the target energy to 28 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "145",
+      "Arrival Time": "Day1_18:15",
+      "Expected Departure Time": "Day1_23:45",
+      "Target Energy (kWh)": 28
+    }
+  },
+  {
+    "index": 124,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 205. Family emergency came up—I have to leave earlier. Please change my departure time to 14:30. Keep everything else the same.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "205",
+      "Expected Departure Time": "Day0_14:30"
+    }
+  },
+  {
+    "index": 125,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 436—I forgot I had a quick errand! Arrival pushed to 11:20. Still leaving at 12:15. That tiny 0.92 kWh top-up is still perfect.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "436",
+      "Arrival Time": "Day0_11:20",
+      "Expected Departure Time": "Day0_12:15",
+      "Target Energy (kWh)": 0.92
+    }
+  },
+  {
+    "index": 126,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 253. My dentist ran over—can I arrive at 10:45 instead of 10:15? Only have until 11:00, so please prioritize fast charging.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "253",
+      "Arrival Time": "Day0_10:45",
+      "Expected Departure Time": "Day0_11:00"
+    }
+  },
+  {
+    "index": 127,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 403—quick change! Got a meeting moved up, so I’ll arrive at 13:45 instead of 14:00. Departure stays at 15:30. No change to the energy needed, thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "403",
+      "Arrival Time": "Day0_13:45",
+      "Expected Departure Time": "Day0_15:30"
+    }
+  },
+  {
+    "index": 128,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 105—just adjusting my tomorrow’s charging plan. I’ll actually be arriving about 30 minutes earlier than scheduled, so please update my arrival time to 11:30 AM on July 31st, 2019. My departure time stays the same at 3:00 PM, but I’d also like to increase my target energy from around 1.34 kWh to 8 kWh—still well under the 35 kWh limit, so that should be fine. No V2G needed, and my max power capability hasn’t changed. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "105",
+      "Arrival Time": "Day1_11:30",
+      "Expected Departure Time": "Day1_15:00",
+      "Target Energy (kWh)": 8.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 129,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 430 here—my dinner reservation got moved up. I’ll need to leave by 19:15 instead of 20:00. Arriving as scheduled at 17:45. Still need ~12.3 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "430",
+      "Expected Departure Time": "Day0_19:15",
+      "Arrival Time": "Day0_17:45",
+      "Target Energy (kWh)": 12.3
+    }
+  },
+  {
+    "index": 130,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 124—I need to tweak my today's charging schedule a bit. I’ll actually be arriving about 30 minutes earlier than planned, so please update my arrival time to 10:15 AM on July 31st, 2019. Because of that, I can also leave a little sooner—let’s move my departure time up to 12:00 PM the same day. Oh, and I don’t need quite as much charge as I first thought; you can lower my target energy to 6.5 kWh. Everything else stays the same—still supporting V2G and all. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "124",
+      "Arrival Time": "Day0_10:15",
+      "Expected Departure Time": "Day0_12:00",
+      "Target Energy (kWh)": 6.5,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 131,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, it’s EV 442. I just realized I’ve got a meeting running late—can I shift my departure from 15:00 to 16:00? Arrival stays at 10:30, and I still need that full 11.2 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "442",
+      "Arrival Time": "Day0_10:30",
+      "Expected Departure Time": "Day0_16:00",
+      "Target Energy (kWh)": 11.2
+    }
+  },
+  {
+    "index": 132,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 118—adjusting my today’s afternoon schedule. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 14:15 instead of 14:45. Also, I’m planning to leave a little sooner, so shift my departure time to 17:45. Oh, and I don’t need quite as much charge—could you lower my target energy to 12 kWh? Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "118",
+      "Arrival Time": "Day0_14:15",
+      "Expected Departure Time": "Day0_17:45",
+      "Target Energy (kWh)": 12.0
+    }
+  },
+  {
+    "index": 133,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 432—my afternoon meeting was canceled! I’ll arrive earlier at 16:15. Departure still 19:45. And hey, can I increase the charge to 10 kWh? Was originally 8.45.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "432",
+      "Arrival Time": "Day0_16:15",
+      "Expected Departure Time": "Day0_19:45",
+      "Target Energy (kWh)": 10.0
+    }
+  },
+  {
+    "index": 134,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 250 here—my client meeting wrapped early. Can I arrive at 13:30 instead of 14:00? Leaving at 15:30 as planned.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "250",
+      "Arrival Time": "Day0_13:30",
+      "Expected Departure Time": "Day0_15:30"
+    }
+  },
+  {
+    "index": 135,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 275. Late night shift ended early—can I arrive at 21:15 and leave by 22:00? Energy need drops slightly to 3.9 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "275",
+      "Arrival Time": "Day0_21:15",
+      "Expected Departure Time": "Day0_22:00",
+      "Target Energy (kWh)": 3.9
+    }
+  },
+  {
+    "index": 136,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 160—I need to tweak my charging schedule a bit for today. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 09:00 AM on July 31st, 2019. Also, I won’t be staying as long—my departure’s now at 13:15 instead of 14:00. Oh, and I’d like to bump up my target energy to 28 kWh since I’ve got a longer trip coming up right after. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "160",
+      "Arrival Time": "Day0_09:00",
+      "Expected Departure Time": "Day0_13:15",
+      "Target Energy (kWh)": 28
+    }
+  },
+  {
+    "index": 137,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 286 here—family emergency came up. I’ll now arrive at 13:15 instead of 12:30. Still departing at 16:45, and I’ll stick with the same energy target.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "286",
+      "Arrival Time": "Day0_13:15",
+      "Expected Departure Time": "Day0_16:45"
+    }
+  },
+  {
+    "index": 138,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 185—I need to tweak my tomorrow's charging schedule a bit. I’m gonna arrive about 20 minutes later than originally planned, so please update my expected arrival time to 16:35 instead of 16:15. Because of that, I’ll also be leaving a little later—push the departure time to 18:00. Oh, and I don’t need quite as much charge this time; let’s lower the target energy to 5.5 kWh. Everything else stays the same—still V2G-enabled and all. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "185",
+      "Arrival Time": "Day1_16:35",
+      "Expected Departure Time": "Day1_18:00",
+      "Target Energy (kWh)": 5.5,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 139,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, it’s EV 200—my kid just threw up in the car, so I’m gonna be late. Can you push my arrival to 18:45?",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "200",
+      "Arrival Time": "Day0_18:45"
+    }
+  },
+  {
+    "index": 140,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 108—adjusting my tomorrow’s charging window. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 10:15 AM on July 31st, 2019. Just wanted to make sure the system charges me during that adjusted window. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "108",
+      "Arrival Time": "Day1_10:15"
+    }
+  },
+  {
+    "index": 141,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 238 calling. Got a last-minute pickup—can I arrive at 14:15 and leave at 15:00? Same energy needed.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "238",
+      "Arrival Time": "Day0_14:15",
+      "Expected Departure Time": "Day0_15:00"
+    }
+  },
+  {
+    "index": 142,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 239. My afternoon meeting was canceled—I’ll arrive at 15:45 and leave at 17:00. Target energy stays at 5.1 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "239",
+      "Arrival Time": "Day0_15:45",
+      "Expected Departure Time": "Day0_17:00",
+      "Target Energy (kWh)": 5.1
+    }
+  },
+  {
+    "index": 143,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey VPP, EV 257—my lunch break got cut short. Can I arrive at 12:45 instead of 13:00? Still need to leave by 14:15.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "257",
+      "Arrival Time": "Day0_12:45",
+      "Expected Departure Time": "Day0_14:15"
+    }
+  },
+  {
+    "index": 144,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Quick update: EV 411. I’m running behind—make that arrival 16:20, departure 16:50. Still only need about 1.8 kWh. Sorry for the late notice!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "411",
+      "Arrival Time": "Day0_16:20",
+      "Expected Departure Time": "Day0_16:50",
+      "Target Energy (kWh)": 1.8
+    }
+  },
+  {
+    "index": 145,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 443 calling in—family dinner ran longer than expected. Can we bump my arrival from 18:30 to 19:15? Departure can stay at 21:30; target energy unchanged.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "443",
+      "Arrival Time": "Day0_19:15",
+      "Expected Departure Time": "Day0_21:30"
+    }
+  },
+  {
+    "index": 146,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 30—I need to tweak my tomorrow's charging schedule a bit. I’ll actually be arriving about 15 minutes earlier than planned, so please update my expected arrival time to 8:30 AM instead of 8:45 AM on July 31st, 2019. My departure time and target energy—still around 6.1 kWh—can stay the same. Just wanted to make sure the system adjusts for that earlier plug-in time. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "30",
+      "Arrival Time": "Day1_08:30",
+      "Expected Departure Time": "Day1_08:45",
+      "Target Energy (kWh)": 6.1
+    }
+  },
+  {
+    "index": 147,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 295—I’m feeling under the weather and might leave early. Can we move departure to 11:15? Arrival still 09:30. Also, reduce target energy to 5.5 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "295",
+      "Arrival Time": "Day0_09:30",
+      "Expected Departure Time": "Day0_11:15",
+      "Target Energy (kWh)": 5.5
+    }
+  },
+  {
+    "index": 148,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Yo, EV 301 here—my dinner ran late, so I won’t get to the charger until 20:25. Can you bump my arrival to 20:25? Departure stays at 20:15… wait, that doesn’t make sense—actually, push departure to 20:40 too. And maybe add a bit more juice? Let’s say 0.3 kWh instead of 0.11.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "301",
+      "Arrival Time": "Day0_20:25",
+      "Expected Departure Time": "Day0_20:40",
+      "Target Energy (kWh)": 0.3
+    }
+  },
+  {
+    "index": 149,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Yo, EV 232. My kid’s school drop-off took forever—push arrival to 09:50? Departure now 11:30 to keep the same window length.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "232",
+      "Arrival Time": "Day0_09:50",
+      "Expected Departure Time": "Day0_11:30"
+    }
+  },
+  {
+    "index": 150,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 289 speaking—my dinner plans changed. I’ll now leave at 19:45 instead of 20:15. Arrival stays 18:30. Keep the same energy target, please.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "289",
+      "Expected Departure Time": "Day0_19:45",
+      "Arrival Time": "Day0_18:30"
+    }
+  },
+  {
+    "index": 151,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 137—I need to tweak my charging schedule for tomorrow. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 14:55 instead of 15:15. Also, I’m in a bit of a rush, so I’d like to leave 15 minutes sooner—make my departure time 17:00. Oh, and I don’t need as much charge as I thought; let’s lower the target energy to 5.8 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "137",
+      "Arrival Time": "Day1_14:55",
+      "Expected Departure Time": "Day1_17:00",
+      "Target Energy (kWh)": 5.8
+    }
+  },
+  {
+    "index": 152,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 179—I need to tweak my charging schedule a bit for tomorrow. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 2019-07-31 07:30:00. Also, I’ve got a meeting pushed back, so I can stay a little longer—change my departure time to 2019-07-31 11:15:00. Oh, and I’d like a bit more charge—bump the target energy up to 28 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "179",
+      "Arrival Time": "Day1_07:30",
+      "Expected Departure Time": "Day1_11:15",
+      "Target Energy (kWh)": 28
+    }
+  },
+  {
+    "index": 153,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 44—I need to tweak my charging schedule a bit. I’m gonna arrive about 30 minutes earlier than planned, so please update my arrival time to 19:30 instead of 20:00 on tomorrow. Also, I won’t be leaving as late—can you move my departure time up to 23:30? Oh, and I actually don’t need quite as much charge; let’s lower the target energy to 6.5 kWh. Everything else stays the same. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "44",
+      "Arrival Time": "Day1_19:30",
+      "Expected Departure Time": "Day1_23:30",
+      "Target Energy (kWh)": 6.5
+    }
+  },
+  {
+    "index": 154,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 115—small update to my tomorrow’s morning schedule. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 9:55 AM on July 31st, 2019. Because of that, I can also leave a little sooner—let’s move my departure time up to 11:25 AM the same day. Oh, and I don’t need quite as much charge this time; you can lower my target energy to 4.8 kWh. Everything else stays the same—still supporting V2G and all. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "115",
+      "Arrival Time": "Day1_09:55",
+      "Expected Departure Time": "Day1_11:25",
+      "Target Energy (kWh)": 4.8,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 155,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 100—I need to tweak my charging schedule for tomorrow a bit. I’ll actually be arriving about 15 minutes later than originally planned, so please update my expected arrival time to 2019-07-31 09:30:00. Because of that, I’d also like to push my departure time back by the same 15 minutes, making it 2019-07-31 10:30:00. Oh, and I’ve realized I’ll need a bit more juice—could you bump up my target energy to 8.5 kWh? Everything else, like the max power and V2G capability, stays the same. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "100",
+      "Arrival Time": "Day1_09:30",
+      "Expected Departure Time": "Day1_10:30",
+      "Target Energy (kWh)": 8.5
+    }
+  },
+  {
+    "index": 156,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, EV 246—family dinner’s starting later than planned. Can I shift my arrival to 20:00? Departure would then be around 23:15. Also, I might need a bit more juice—bump target energy to 17 kWh?",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "246",
+      "Arrival Time": "Day0_20:00",
+      "Expected Departure Time": "Day0_23:15",
+      "Target Energy (kWh)": 17.0
+    }
+  },
+  {
+    "index": 157,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "It’s EV 228. I’m gonna work from the car longer—can I extend departure to 17:00? Arrival still 09:30.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "228",
+      "Arrival Time": "Day0_09:30",
+      "Expected Departure Time": "Day0_17:00"
+    }
+  },
+  {
+    "index": 158,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 153—I need to tweak my charging schedule a bit for today. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 10:30 AM on July 31st, 2019. Everything else—max power and V2G enabled—remains unchanged. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "153",
+      "Arrival Time": "Day0_10:30"
+    }
+  },
+  {
+    "index": 159,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 135—I need to tweak my charging schedule for tomorrow. I’m gonna arrive about 30 minutes earlier than planned, so please update my arrival time to 21:15 instead of 21:45. Also, I’ll be leaving a bit later—push the departure time to 23:30. And since I’ve got a longer window now, I’d like to bump up my target energy to 28 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "135",
+      "Arrival Time": "Day1_21:15",
+      "Expected Departure Time": "Day1_23:30",
+      "Target Energy (kWh)": 28
+    }
+  },
+  {
+    "index": 160,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 18. I’ll actually be arriving about 30 minutes earlier than planned, so change my expected arrival time to 22:15 instead of 22:45 for tomorrow. Also, I won’t be leaving as early—push my departure time back by an hour, so that’s 01:45 instead of 00:45 the day after tomorrow. And while you’re at it, I’d like to charge a bit more—bump the target energy up to 25 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "18",
+      "Arrival Time": "Day1_22:15",
+      "Expected Departure Time": "Day2_01:45",
+      "Target Energy (kWh)": 25
+    }
+  },
+  {
+    "index": 161,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "This is EV 445—I’m feeling under the weather and won’t be heading out until later. Can we change arrival to 9:00? Departure can shift to 12:45 if needed, but keep the same energy target.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "445",
+      "Arrival Time": "Day0_09:00",
+      "Expected Departure Time": "Day0_12:45"
+    }
+  },
+  {
+    "index": 162,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 410 here—my client meeting got rescheduled. I’ll now arrive at 11:30 and stay until 15:00. Keep the energy at ~8.8 kWh; just spreading it out a bit more.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "410",
+      "Arrival Time": "Day0_11:30",
+      "Expected Departure Time": "Day0_15:00",
+      "Target Energy (kWh)": 8.8
+    }
+  },
+  {
+    "index": 163,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 230. Change of plans—I’ll actually arrive tonight at 19:00 instead of 18:30. Departure stays 03:45 tomorrow.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "230",
+      "Arrival Time": "Day0_19:00",
+      "Expected Departure Time": "Day1_03:45"
+    }
+  },
+  {
+    "index": 164,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 104—need to tweak my today’s charging plan. I’m actually running about 20 minutes late, so please update my expected arrival time to 14:05 instead of 13:45. That also means I won’t be able to leave at 14:00 anymore—push my departure time to 14:25. Oh, and I’d like to charge a bit more while I’m there; let’s bump the target energy up to 18 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "104",
+      "Arrival Time": "Day0_14:05",
+      "Expected Departure Time": "Day0_14:25",
+      "Target Energy (kWh)": 18
+    }
+  },
+  {
+    "index": 165,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 408 calling in. Got a flat tire—won’t make it till 10:00. Leaving at 12:00 instead. Please adjust accordingly; keep the same energy target.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "408",
+      "Arrival Time": "Day0_10:00",
+      "Expected Departure Time": "Day0_12:00"
+    }
+  },
+  {
+    "index": 166,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 9—I need to tweak my charging schedule for tomorrow. I’m gonna arrive about 15 minutes earlier than planned, so please update my expected arrival time to 17:00 instead of 17:15. Also, I’d like to bump up my target energy from around 2.4 kWh to 8 kWh—still well under the 35 kWh limit, so that should be fine. My departure time stays the same at 18:00, and I’m still okay with V2G support if needed. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "9",
+      "Arrival Time": "Day1_17:00",
+      "Expected Departure Time": "Day1_18:00",
+      "Target Energy (kWh)": 8.0,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 167,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 110—just updating my tomorrow’s charging schedule. I’ll actually be arriving about 15 minutes earlier than planned, so please update my expected arrival time to 10:30 AM on July 31st, 2019. Since I’m coming in sooner, I’d also like to leave a little earlier—make my departure time 11:30 AM instead of 11:45 AM. Oh, and I’ve realized I don’t need quite as much charge; let’s lower the target energy to 3.0 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "110",
+      "Arrival Time": "Day1_10:30",
+      "Expected Departure Time": "Day1_11:30",
+      "Target Energy (kWh)": 3.0
+    }
+  },
+  {
+    "index": 168,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 37. I need to tweak my charging schedule a bit—can you update tomorrow's request for me? I’ll actually be arriving about 20 minutes earlier than planned, so change my expected arrival time to 15:10. Also, I’m in a bit of a rush, so I’d like to leave by 16:45 instead of 17:00. Oh, and I don’t need as much charge as I thought—I’ll only require 5.5 kWh instead of the original 6.8. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "37",
+      "Arrival Time": "Day1_15:10",
+      "Expected Departure Time": "Day1_16:45",
+      "Target Energy (kWh)": 5.5
+    }
+  },
+  {
+    "index": 169,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 25—I need to tweak my tomorrow's charging schedule a bit. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 14:15 instead of 14:45. Also, I’m hoping to leave a little sooner, so can you move my departure time up to 19:45? And while you’re at it, I’d like to increase my target energy to 22 kWh—my battery’s been draining faster lately, and I want a bit more buffer. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "25",
+      "Arrival Time": "Day1_14:15",
+      "Expected Departure Time": "Day1_19:45",
+      "Target Energy (kWh)": 22.0
+    }
+  },
+  {
+    "index": 170,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 448 speaking. I’m actually staying downtown longer than planned—can I extend my departure to 18:00? Arrival remains 10:30, and I still need the full 27.3 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "448",
+      "Arrival Time": "Day0_10:30",
+      "Expected Departure Time": "Day0_18:00",
+      "Target Energy (kWh)": 27.3
+    }
+  },
+  {
+    "index": 171,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 164—I need to tweak my charging schedule a bit for tomorrow. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 14:30 instead of 15:00 on July 31st, 2019. My departure time and target energy (still around 11.4 kWh) are unchanged, so no adjustments needed there. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "164",
+      "Arrival Time": "Day1_14:30",
+      "Target Energy (kWh)": 11.4
+    }
+  },
+  {
+    "index": 172,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 143—I need to tweak my charging schedule for tomorrow. I’ll actually be arriving about 15 minutes earlier than planned, so please update my expected arrival time to 09:15 AM on July 31st, 2019. Also, I won’t be staying as long; I’ll be leaving at 10:45 AM instead of 11:00 AM. Oh, and I just checked my battery—I only need 7.5 kWh this time, not the original 8.78. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "143",
+      "Arrival Time": "Day1_09:15",
+      "Expected Departure Time": "Day1_10:45",
+      "Target Energy (kWh)": 7.5
+    }
+  },
+  {
+    "index": 173,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 130—I need to tweak my today's charging schedule a bit. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 14:10. Also, I’m in a bit of a rush later, so I’ll be leaving at 17:00 instead of 17:30. Oh, and I don’t need quite as much charge—could you lower my target energy to 10.5 kWh? Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "130",
+      "Arrival Time": "Day0_14:10",
+      "Expected Departure Time": "Day0_17:00",
+      "Target Energy (kWh)": 10.5
+    }
+  },
+  {
+    "index": 174,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 39—I need to tweak my charging tomorrow's schedule a bit. I’ll actually be arriving about 20 minutes earlier than planned, so please update my expected arrival time to 13:25 instead of 13:45. Also, I’m in a bit of a rush later, so I’d like to leave by 17:00 sharp—could you move my departure time up by half an hour? Oh, and since I won’t be plugged in as long, I’ll need a bit more juice to hit my target; let’s bump the target energy up to 12 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "39",
+      "Arrival Time": "Day1_13:25",
+      "Expected Departure Time": "Day1_17:00",
+      "Target Energy (kWh)": 12.0
+    }
+  },
+  {
+    "index": 175,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 248—quick one! Got a last-minute errand. Can I push arrival to 17:30? Still gotta leave at 18:00, so maybe just top off with 3 kWh instead of 4.5?",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "248",
+      "Arrival Time": "Day0_17:30",
+      "Expected Departure Time": "Day0_18:00",
+      "Target Energy (kWh)": 3.0
+    }
+  },
+  {
+    "index": 176,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, this is EV 201. Got stuck in traffic on the highway—mind changing my arrival time to 16:45 instead of 16:15?",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "201",
+      "Arrival Time": "Day0_16:45"
+    }
+  },
+  {
+    "index": 177,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 38. I’ll actually be arriving about 15 minutes earlier than planned at tomorrow, so please update my expected arrival time to 18:45 instead of 19:00. Also, I’m in a bit of a rush, so I’d like to leave at 20:15 instead of 20:30. Oh, and I don’t need as much charge as I thought—could you lower my target energy to 2.5 kWh? That should be plenty for tonight. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "38",
+      "Arrival Time": "Day1_18:45",
+      "Expected Departure Time": "Day1_20:15",
+      "Target Energy (kWh)": 2.5
+    }
+  },
+  {
+    "index": 178,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey there, VPP control center! This is EV user 176—I need to tweak my today's charging schedule a bit. I’m gonna arrive about 30 minutes earlier than planned, so please update my arrival time to 9:45 AM on July 31st, 2019. My departure time stays the same at 2:45 PM, and I still only need around 13.1 kWh—no changes there. Thanks for adjusting that for me!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "176",
+      "Arrival Time": "Day0_09:45",
+      "Expected Departure Time": "Day0_14:45",
+      "Target Energy (kWh)": 13.1
+    }
+  },
+  {
+    "index": 179,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 166—I need to tweak my charging schedule a bit for today. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 17:30. Also, I’d like to bump up my target energy from around 3.9 kWh to 12 kWh—still well under the 35 kWh limit, so that should be fine. My departure time stays the same at 20:30, and I’m not using V2G, just regular charging. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "166",
+      "Arrival Time": "Day0_17:30",
+      "Expected Departure Time": "Day0_20:30",
+      "Target Energy (kWh)": 12.0,
+      "V2G Allowed": 0
+    }
+  },
+  {
+    "index": 180,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Morning update: EV 297—I’ll be there at 08:30 sharp, not 08:45. But I have to catch a train, so departure moves up to 09:45. Keep the same energy target.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "297",
+      "Arrival Time": "Day0_08:30",
+      "Expected Departure Time": "Day0_09:45"
+    }
+  },
+  {
+    "index": 181,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 27—I need to tweak my charging schedule for tomorrow. I’ll actually be arriving about 15 minutes later than originally planned, so please update my expected arrival time to 08:00 instead of 07:45. Also, I won’t be leaving until 10:30, so push the departure time back by 15 minutes too. Oh, and I’ve realized I don’t need quite as much charge—could you lower my target energy to 11.5 kWh? Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "27",
+      "Arrival Time": "Day1_08:00",
+      "Expected Departure Time": "Day1_10:30",
+      "Target Energy (kWh)": 11.5
+    }
+  },
+  {
+    "index": 182,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 126—I need to tweak my charging schedule a bit. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 11:15 AM on July 31st, 2019. Also, I won’t be staying as long—my departure’s now at 14:00 instead of 14:30. Oh, and I don’t need quite as much charge; let’s lower the target energy to 11.5 kWh. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "126",
+      "Arrival Time": "Day0_11:15",
+      "Expected Departure Time": "Day0_14:00",
+      "Target Energy (kWh)": 11.5
+    }
+  },
+  {
+    "index": 183,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 256—just confirming: I’ll arrive tonight at 19:30 as scheduled, but I’ll be sleeping in the car, so departure is now 09:30 tomorrow. Energy target stays at ~39.2 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "256",
+      "Arrival Time": "Day0_19:30",
+      "Expected Departure Time": "Day1_09:30",
+      "Target Energy (kWh)": 39.2
+    }
+  },
+  {
+    "index": 184,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "This is EV 225. Big change—I won’t arrive until 11:00, and I’ll stay till 19:30. Also, bump the target energy to 55 kWh if possible?",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "225",
+      "Arrival Time": "Day0_11:00",
+      "Expected Departure Time": "Day0_19:30",
+      "Target Energy (kWh)": 55
+    }
+  },
+  {
+    "index": 185,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, yeah—this is EV 190. I need to tweak my tomorrow's charging plan a bit. I’m gonna arrive about 30 minutes earlier than scheduled, so please update my arrival time to 18:30 instead of 19:00. Also, I won’t be staying as long—I’ll be leaving at 21:15, not 22:00. Oh, and I actually need a bit more juice—can you bump up my target energy to 28 kWh? My battery’s lower than I thought, and I’ve got a longer drive tomorrow. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "190",
+      "Arrival Time": "Day1_18:30",
+      "Expected Departure Time": "Day1_21:15",
+      "Target Energy (kWh)": 28.0
+    }
+  },
+  {
+    "index": 186,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 7—I need to tweak my tomorrow's charging schedule a bit. I’m gonna arrive about 30 minutes earlier than planned, so please update my arrival time to 20:00 instead of 20:30 on July 31st. My departure time stays the same—still leaving at 06:45 on August 1st—and I still need that same target energy of around 21.96 kWh. Everything else is good as is! Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "7",
+      "Arrival Time": "Day1_20:00",
+      "Expected Departure Time": "Day2_06:45",
+      "Target Energy (kWh)": 21.96
+    }
+  },
+  {
+    "index": 187,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 426 here—my yoga class ran over! Can we shift arrival to 19:15? Departure stays 22:00. Energy needed: still ~16.2 kWh.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "426",
+      "Arrival Time": "Day0_19:15",
+      "Expected Departure Time": "Day0_22:00",
+      "Target Energy (kWh)": 16.2
+    }
+  },
+  {
+    "index": 188,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 284 here—got a last-minute errand, so I’ll be delayed. Push my arrival to 11:45, please? Departure can stay at 15:30. Oh, and I actually only need 17 kWh now—charged a bit at home.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "284",
+      "Arrival Time": "Day0_11:45",
+      "Expected Departure Time": "Day0_15:30",
+      "Target Energy (kWh)": 17
+    }
+  },
+  {
+    "index": 189,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 409. I’m feeling under the weather and heading home early. Can I shorten my stay? Arriving at 8:30 as planned, but departing at 9:45 instead of 10:30. Reduce target energy to 7.5 kWh, please.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "409",
+      "Arrival Time": "Day0_08:30",
+      "Expected Departure Time": "Day0_09:45",
+      "Target Energy (kWh)": 7.5
+    }
+  },
+  {
+    "index": 190,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV number 45—I need to tweak my charging schedule a bit. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 6:00 a.m. on today. Also, I’ve realized I don’t need quite as much charge—could you lower my target energy to 11.5 kWh? My departure time is still good at 11:30 a.m., so no changes there. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "45",
+      "Arrival Time": "Day0_06:00",
+      "Expected Departure Time": "Day0_11:30",
+      "Target Energy (kWh)": 11.5
+    }
+  },
+  {
+    "index": 191,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey there, this is EV 121—I need to tweak my tomorrow's charging plan a bit. I’ll actually be arriving about 30 minutes earlier than scheduled, so please update my Expected Arrival Time to 18:15 instead of 18:45. Also, I’m planning to leave a bit sooner, so can you move my Expected Departure Time up to 20:30? Oh, and I just checked my battery—turns out I only need around 8 kWh to top up, not the nearly 10 I originally requested. So please adjust my Target Energy down to 8.0 kWh. Thanks a bunch!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "121",
+      "Arrival Time": "Day1_18:15",
+      "Expected Departure Time": "Day1_20:30",
+      "Target Energy (kWh)": 8.0
+    }
+  },
+  {
+    "index": 192,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hi, EV 247. I’m gonna stay downtown longer—can I keep the same arrival (13:45) but extend departure to 22:30? No change to energy needed.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "247",
+      "Arrival Time": "Day0_13:45",
+      "Expected Departure Time": "Day0_22:30"
+    }
+  },
+  {
+    "index": 193,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey VPP! EV 281 here—my meeting ran long, so I won’t get there until 19:30. Please shift my arrival from 18:45 to 19:30. Departure’s still 21:15.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "281",
+      "Arrival Time": "Day0_19:30",
+      "Expected Departure Time": "Day0_21:15"
+    }
+  },
+  {
+    "index": 194,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 162—I need to tweak my charging schedule a bit for today. I’ll actually be arriving about 30 minutes earlier than planned, so please update my expected arrival time to 10:00 AM on July 31st, 2019. My departure time stays the same at 2:45 PM, and I still need that same target energy of around 21.1 kWh. Everything else—max power and V2G enabled—remains unchanged. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "162",
+      "Arrival Time": "Day0_10:00",
+      "Expected Departure Time": "Day0_14:45",
+      "Target Energy (kWh)": 21.1,
+      "V2G Allowed": 1
+    }
+  },
+  {
+    "index": 195,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey VPP team, EV 204 here. I realized I don’t need a full charge—can we lower the target energy to 6.5 kWh? Arrival and departure times are still good.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "204",
+      "Target Energy (kWh)": 6.5
+    }
+  },
+  {
+    "index": 196,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Hey, this is EV 112—quick tweak to my today’s charging plan. I’ll actually be arriving about 15 minutes earlier than scheduled, so please update my arrival time to 16:15. Also, I’m planning to stay a little longer and won’t leave until 17:45 instead of 17:30. Oh, and I’d like to bump up my target energy to 8 kWh—still well under the limit, so that should be fine. Thanks!",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "112",
+      "Arrival Time": "Day0_16:15",
+      "Expected Departure Time": "Day0_17:45",
+      "Target Energy (kWh)": 8.0
+    }
+  },
+  {
+    "index": 197,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "EV 229 calling. My coffee break got cut short—can I arrive at 09:45 and leave at 10:30? Same energy target.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "229",
+      "Arrival Time": "Day0_09:45",
+      "Expected Departure Time": "Day0_10:30"
+    }
+  },
+  {
+    "index": 198,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Yo, EV 441 here—my alarm didn’t go off! I won’t make it by 6:30. Push my arrival to 7:15, and I’ll still need to leave by 7:45 sharp for work.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "441",
+      "Arrival Time": "Day0_07:15",
+      "Expected Departure Time": "Day0_07:45"
+    }
+  },
+  {
+    "index": 199,
+    "split": "test",
+    "event_type": "UpdateRequest",
+    "user_request": "Morning! It’s EV 282—I’m actually leaving home earlier than planned. Can I come in at 09:15 instead of 09:45? Same departure at 11:15.",
+    "target_json": {
+      "RequestType": "UpdateRequest",
+      "EV ID": "282",
+      "Arrival Time": "Day0_09:15",
+      "Expected Departure Time": "Day0_11:15"
+    }
+  },
+  {
+    "index": 200,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, hi—EV 421 here. I just realized I’m stuck in a meeting all night and won’t make it after 9 PM. Can you go ahead and cancel my booking? Appreciate it.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "421"
+    }
+  },
+  {
+    "index": 201,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yo, EV 404 here. That 12:30 PM micro-charge? Forget it—I grabbed a coffee instead and realized I’ve got enough juice. Cancel that 30-minute slot, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "404"
+    }
+  },
+  {
+    "index": 202,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 454. I was set for V2G from 5 to 8:30 PM, but my plans changed—I’ll be out of the city. Cancel my reservation, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "454"
+    }
+  },
+  {
+    "index": 203,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 497. Unexpected carpool duty—picked up coworkers and heading straight to the office. Won’t stop by between 11:45 AM and 3:45 PM. Please cancel. (Had V2G on, but again, no actual grid interaction.)",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "497"
+    }
+  },
+  {
+    "index": 204,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 467. Got a last-minute meeting that runs late—won’t make my 4 PM arrival. Please cancel my reservation until 8 PM.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "467"
+    }
+  },
+  {
+    "index": 205,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Evening, control team—EV 38 here. Dinner ran late, and I’m too tired to stop by. Cancel my 7 to 8:30 PM charging slot.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "38"
+    }
+  },
+  {
+    "index": 206,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 51. My lunch break got cut short—can’t make that 14:45 to 15:30 window. Go ahead and cancel the tiny charge I’d booked.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "51"
+    }
+  },
+  {
+    "index": 207,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Quick call—EV 447. That super short 45-minute window at 5 PM? Not happening. Got pulled into an emergency work thing. Cancel it, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "447"
+    }
+  },
+  {
+    "index": 208,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, EV 351—super short window, I know, but I’m bailing on that 13:45 arrival. Cancel the 45-minute slot, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "351"
+    }
+  },
+  {
+    "index": 209,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Last one—EV 439. Traffic’s a nightmare downtown, and I’m bailing early. Won’t hit that 5:45 PM arrival. Cancel my session. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "439"
+    }
+  },
+  {
+    "index": 210,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 17 here. Lunch ran long, and I missed my window. Actually, I’m just gonna grab coffee and go—skip the 12:30 to 2:30 PM session entirely. Cancel it?",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "17"
+    }
+  },
+  {
+    "index": 211,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, it’s EV 325. Family emergency—won’t be arriving at 6 PM as scheduled. Please cancel my entire charging session through 11:45 PM. Thanks for understanding.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "325"
+    }
+  },
+  {
+    "index": 212,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Good morning! EV 455 here. Had a V2G-enabled charge from 8:45 to 11 AM, but I just got a ride-share offer. Won’t need to charge—please cancel.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "455"
+    }
+  },
+  {
+    "index": 213,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 428. Big oops—I double-booked myself and won’t actually be staying overnight. Can you cancel my 10:30 AM arrival slot? Super sorry!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "428"
+    }
+  },
+  {
+    "index": 214,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Control center, this is EV 442. I had V2G enabled and a long window from 10:30 to 3 PM, but something came up—I won’t be coming in at all today. Cancel the entire booking, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "442"
+    }
+  },
+  {
+    "index": 215,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 381 here. My plans changed—my kid’s soccer game got rescheduled, so I won’t be stopping by at 6 PM like I thought. Go ahead and cancel that 1.5-hour slot. Appreciate it!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "381"
+    }
+  },
+  {
+    "index": 216,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 472 speaking. Just found out I’ve got a client call during my charging window. Can’t make it from 2 to 5:15 PM—please cancel.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "472"
+    }
+  },
+  {
+    "index": 217,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hello? This is EV 344. I just realized I’ll be out of town today—definitely won’t make my 3:45 PM arrival. Kindly cancel the entire reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "344"
+    }
+  },
+  {
+    "index": 218,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 91 here. Quick lunch break turned into a remote meeting—won’t make my 11:15 to 12:30 PM charge. Cancel it, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "91"
+    }
+  },
+  {
+    "index": 219,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 373. Got invited to dinner earlier—won’t make my 7 PM arrival. Cancel the 7 to 8 PM V2G reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "373"
+    }
+  },
+  {
+    "index": 220,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, this is EV 360. Got held up at work—won’t make it for my 3:45 PM slot. Please cancel the whole reservation. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "360"
+    }
+  },
+  {
+    "index": 221,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 468. My car’s acting up, so I’m heading straight to the mechanic instead of charging. Cancel my 3:45–7 PM slot, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "468"
+    }
+  },
+  {
+    "index": 222,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Last one—EV 39. Construction detour made me miss my turn, and now I’m way off schedule. Not making it by 1:45. Cancel the reservation, please!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "39"
+    }
+  },
+  {
+    "index": 223,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, quick one—EV 32. That 15-minute top-up at 10 AM? No longer needed. Battery’s at 92%. Cancel the reservation, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "32"
+    }
+  },
+  {
+    "index": 224,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 361 here. Change of plans—I’m stuck in traffic and won’t arrive until way past 4 PM. Better cancel my booking from 4:15 to 8:45.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "361"
+    }
+  },
+  {
+    "index": 225,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 334. Got delayed at work—won’t make the 4:45 PM arrival. Cancel my two-hour block ending at 6:45 PM. Maybe reschedule for tomorrow?",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "334"
+    }
+  },
+  {
+    "index": 226,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 413 speaking. Changed my mind—I’ll charge overnight at home instead of using the public station. Please cancel my 5 PM to 9:15 PM reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "413"
+    }
+  },
+  {
+    "index": 227,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hello, EV 302 speaking. I’ve got a last-minute meeting, so I can’t come in between 9:15 AM and noon anymore. Please cancel my charging request. Appreciate it!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "302"
+    }
+  },
+  {
+    "index": 228,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, this is EV 20—I’ve got a last-minute work call and won’t make it in today. Please cancel my whole booking for this afternoon.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "20"
+    }
+  },
+  {
+    "index": 229,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 317 here. My early errand got postponed, so I won’t be at the station from 7:15 to 9:15 AM. Cancel my reservation, please—including V2G.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "317"
+    }
+  },
+  {
+    "index": 230,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 327. Big update—I’m not coming in today, so go ahead and cancel my V2G-enabled session from 3 PM to 8 PM. Sorry for the last-minute change!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "327"
+    }
+  },
+  {
+    "index": 231,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 398 speaking. My overnight stay got canceled—hotel overbooked! So I won’t be parked from 5:45 PM till 5 AM. Please cancel that massive charging session. Bummer, but what can you do?",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "398"
+    }
+  },
+  {
+    "index": 232,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Last one—EV 339. That massive all-day reservation from 10:45 AM to 10:15 PM? Yeah… car’s in the shop. Won’t be needing it. Cancel everything. Sorry for the trouble!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "339"
+    }
+  },
+  {
+    "index": 233,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 16. Got offered a free charge at work, so I won’t need the public spot tonight. Please cancel my 5:45 PM to 10 PM reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "16"
+    }
+  },
+  {
+    "index": 234,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, this is EV 60—something came up and I can’t make it tonight. Please cancel my whole reservation from 6:30 PM to 10 PM. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "60"
+    }
+  },
+  {
+    "index": 235,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, this is EV 312. Evening plans fell through—I won’t be stopping by at 6:30 PM. Please cancel my reservation for 6:30 to 7:45 PM.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "312"
+    }
+  },
+  {
+    "index": 236,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey there—EV 438. My event got rescheduled, so I won’t be around from 6 to 10:15 PM. Cancel my charging plan, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "438"
+    }
+  },
+  {
+    "index": 237,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning crew, EV 72 here. Had to reroute—won’t make the 9:45 AM arrival. Cancel my pre-noon charge window. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "72"
+    }
+  },
+  {
+    "index": 238,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 481 here. I’ve got a last-minute meeting—won’t be stopping by at 9 a.m. anymore. Go ahead and cancel that half-hour slot. Also, since I had V2G enabled, just double-check nothing’s scheduled on your end.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "481"
+    }
+  },
+  {
+    "index": 239,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Last one—EV 459. Was supposed to charge early, 8 to 10:15 AM, with V2G on, but I left home later than planned and won’t make it. Cancel the reservation, please!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "459"
+    }
+  },
+  {
+    "index": 240,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 331 checking in. That tiny 45-minute window at 6:45 PM? Not needed anymore—charged elsewhere. Cancel it, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "331"
+    }
+  },
+  {
+    "index": 241,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, yeah—EV 411. Just realized I don’t actually need that tiny top-up at 4 PM. Battery’s fine. Cancel the 30-minute reservation, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "411"
+    }
+  },
+  {
+    "index": 242,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 86 checking in. My morning errand got canceled—I won’t be at the station between 9 and 10:15 AM. Go ahead and release my spot. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "86"
+    }
+  },
+  {
+    "index": 243,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi there, EV 304. Just a quick heads-up—I won’t need that half-hour charge at 9 PM. Cancel my reservation, please. All good otherwise!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "304"
+    }
+  },
+  {
+    "index": 244,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 475 here. Power went out at home, so I’m staying with friends tonight. Won’t need that late-night charging from 8:15 PM onward. Cancel please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "475"
+    }
+  },
+  {
+    "index": 245,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, it’s EV 407. I’m doing a quick errand downtown instead—won’t make the 2:30 PM stop. Please scrap that 45-minute V2G session. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "407"
+    }
+  },
+  {
+    "index": 246,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 23. Traffic’s insane downtown—I’m scrapping my trip entirely. Cancel my 1:15 to 3:30 reservation. Appreciate it!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "23"
+    }
+  },
+  {
+    "index": 247,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi there—it’s EV 424. Looks like I’m heading out of town earlier than expected, so I won’t need that 3:45 PM charge. Please cancel my session.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "424"
+    }
+  },
+  {
+    "index": 248,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 450 here. Had a solid afternoon slot—12:45 to 5 PM—but my client canceled. No need for that 21 kWh charge now. Please cancel the booking.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "450"
+    }
+  },
+  {
+    "index": 249,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 65 here. Got an early errand done—won’t be arriving at 8:15 AM anymore. Please cancel my short morning charge window.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "65"
+    }
+  },
+  {
+    "index": 250,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 471. My dinner plans got moved up, so I won’t have time to charge between 6 and 7:15 PM. Cancel that reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "471"
+    }
+  },
+  {
+    "index": 251,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 446. Had a slot from 4:45 to 7 PM, but my kid’s soccer game got rescheduled—gotta pick them up instead. Cancel my charging plan, please.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "446"
+    }
+  },
+  {
+    "index": 252,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Control center, this is EV 363. My meeting got moved—won’t be there at 2 PM anymore. Please scratch my 2 to 3:45 PM reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "363"
+    }
+  },
+  {
+    "index": 253,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Control center, this is EV 323. Emergency came up—can’t make my 11:15 AM to 1:45 PM window. Please cancel the entire reservation. Appreciate it.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "323"
+    }
+  },
+  {
+    "index": 254,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yeah, uh… EV 62. Morning plans fell through—I’m not coming in at all. Scrap the 8:15 AM to 11:15 AM slot. Appreciate it!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "62"
+    }
+  },
+  {
+    "index": 255,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yo, VPP team—EV 303 speaking. I’m not coming in today, so go ahead and nix my 9 AM to 12:45 PM reservation. Also, since I had V2G enabled, make sure nothing’s scheduled on that end either.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "303"
+    }
+  },
+  {
+    "index": 256,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 378. Got pulled into an all-hands meeting—can’t leave by 4:15 PM as planned. Cancel my 1:30 to 4:15 PM session.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "378"
+    }
+  },
+  {
+    "index": 257,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, this is EV 460—something came up and I can’t make it today. Please cancel my reservation for 6:30 PM. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "460"
+    }
+  },
+  {
+    "index": 258,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, yeah—EV 311. Can’t do the 10 AM to 12:15 PM slot anymore. Meeting ran over. Cancel it, please?",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "311"
+    }
+  },
+  {
+    "index": 259,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, this is EV 54. I just checked my battery—actually good to go. Don’t need that 9:30 to 11:30 AM session. Please cancel it.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "54"
+    }
+  },
+  {
+    "index": 260,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 94. Only had a one-hour window booked (11:15–12:15), but now I’m working remotely. Cancel that quick top-up—I’m good on range.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "94"
+    }
+  },
+  {
+    "index": 261,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, it’s EV 6. Got stuck in traffic and now I’m heading straight home. Won’t make the 5 to 7 PM slot. Cancel my reservation, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "6"
+    }
+  },
+  {
+    "index": 262,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 389 here. Got a better offer—my buddy’s letting me charge at his place with solar power! So I won’t need your station between 2:30 and 4:30 PM. Cancel my reservation. Eco win!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "389"
+    }
+  },
+  {
+    "index": 263,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi there, EV 21 here. My meeting got moved up, so I’m not coming at 11 anymore. Go ahead and cancel that reservation—thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "21"
+    }
+  },
+  {
+    "index": 264,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "VPP, this is EV 36. I’ve got V2G on, but I’m heading straight to the airport now. Won’t be stopping at 4:45. Cancel the reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "36"
+    }
+  },
+  {
+    "index": 265,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 5 here. My evening plans fell through—I won’t be plugging in between 8:30 PM and 1:30 AM. Also, since I had V2G enabled, just to be clear: full cancellation, no discharge either.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "5"
+    }
+  },
+  {
+    "index": 266,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 29 here. Got bumped to a different project site—won’t be back by 12:30. Cancel my charging slot this afternoon.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "29"
+    }
+  },
+  {
+    "index": 267,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 403 calling in. Traffic’s a nightmare—I’m running way late and won’t hit that 2 PM window. Better cancel the whole thing. Sorry for the hassle!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "403"
+    }
+  },
+  {
+    "index": 268,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 457. Booked from 6:45 to 10:30 PM, but I just got invited to dinner with friends. Might not get back in time—better cancel the whole thing.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "457"
+    }
+  },
+  {
+    "index": 269,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning crew, EV 314. Woke up late and missed my early window. Please cancel the 6:15 to 9:15 AM reservation. Might swing by later if possible.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "314"
+    }
+  },
+  {
+    "index": 270,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning! It’s EV 445. I was booked from 8:15 AM to noon, but my shift changed. Won’t be able to charge then. Kindly cancel my reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "445"
+    }
+  },
+  {
+    "index": 271,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yo! EV 462. Got stuck in traffic downtown and now I’m way off schedule. Scratch my noon-to-1:45 booking—won’t be showing up.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "462"
+    }
+  },
+  {
+    "index": 272,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, EV 11. That 30-minute ultra-fast top-up? Not needed anymore—I found another charger closer to home. Go ahead and cancel my 5:15 to 5:45 PM slot.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "11"
+    }
+  },
+  {
+    "index": 273,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 469 here—just got a call from my kid’s school. Gotta pick them up early, so I can’t charge between 6:45 and 7:45 PM. Cancel it, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "469"
+    }
+  },
+  {
+    "index": 274,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 485 calling in. I just realized I left my charger at home—kinda pointless to come in now. Please cancel my booking from 2:45 to 5:15 PM. Might swing by tomorrow instead.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "485"
+    }
+  },
+  {
+    "index": 275,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 31. Big update: I’m leaving town tonight instead of tomorrow morning. So scratch that overnight charge from 5 PM to 2 AM—cancel it all.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "31"
+    }
+  },
+  {
+    "index": 276,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 337 here. Major schedule shift—I won’t be available between 1 PM and 4:45 PM. Go ahead and cancel that high-power charging session. Thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "337"
+    }
+  },
+  {
+    "index": 277,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hello, this is EV 83. Due to a family emergency, I can’t come in as scheduled from 5:15 to 8:45 PM. Kindly cancel my entire reservation. Sorry for the short notice!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "83"
+    }
+  },
+  {
+    "index": 278,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 377 checking in. Just got word my appointment’s rescheduled—won’t be free between 11:15 AM and 2:30 PM. Please cancel.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "377"
+    }
+  },
+  {
+    "index": 279,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 313 here. That super short 15-minute window at 3:45 PM? Yeah, I’m not gonna make it. Cancel it—barely even needed that top-up anyway.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "313"
+    }
+  },
+  {
+    "index": 280,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 73. Evening plans changed—won’t be plugging in between 6:15 and 7:30 PM. Please remove that reservation from the system.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "73"
+    }
+  },
+  {
+    "index": 281,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Uh, quick message from EV 466—I just realized I only booked a 15-minute slot at 11:15 AM? Anyway, scratch that. Not coming in at all.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "466"
+    }
+  },
+  {
+    "index": 282,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 432. Unexpected carpool situation—won’t need to charge between 4:45 and 7:45 PM. Go ahead and cancel my slot.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "432"
+    }
+  },
+  {
+    "index": 283,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 48 here. Change of plans—I’ll be working remotely all day, so no need for that 11:15 AM to 3:45 PM charge. Cancel it, please!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "48"
+    }
+  },
+  {
+    "index": 284,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning! EV 470. Decided to take the train today instead—no need for that 6 AM to 11 AM charging block. Please cancel.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "470"
+    }
+  },
+  {
+    "index": 285,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning! EV 1 here. I just got called into an early meeting—won’t be able to charge between 6 and 8 AM like planned. Go ahead and cancel that slot for me.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "1"
+    }
+  },
+  {
+    "index": 286,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yo, EV 82 speaking. My afternoon plans fell through—won’t be stopping by between 3:45 and 5:15. Cancel that booking, please. Might swing by later this week instead.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "82"
+    }
+  },
+  {
+    "index": 287,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 384 speaking. Got called into an emergency shift at the hospital—won’t be able to come in at noon like planned. Please cancel my reservation between 12:15 and 1:45 PM. Sorry for the late notice!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "384"
+    }
+  },
+  {
+    "index": 288,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Last one—EV 79. Thought I’d stop by between 10:30 and noon, but my battery’s at 80%. All good! Cancel the charge request, thanks!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "79"
+    }
+  },
+  {
+    "index": 289,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "This is EV 87. Big change of plans—I’m heading out of town earlier than expected. Can’t stay from 2:45 to 5:45 PM. Please cancel my high-energy session. And since V2G was enabled, just ignore any discharge instructions.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "87"
+    }
+  },
+  {
+    "index": 290,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 50. Just got word I’m on standby for a flight—won’t be able to come in at 2:15 PM. Please scrap my 2:15–4:00 PM slot. Sorry for the hassle!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "50"
+    }
+  },
+  {
+    "index": 291,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hey, EV 74. I was supposed to be there from 10:15 AM to 2:30 PM with V2G on, but I’m working remotely instead. Cancel the whole thing!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "74"
+    }
+  },
+  {
+    "index": 292,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 386 here. Family dinner got moved up—won’t be free at 7:30 PM anymore. Please cancel my reservation. Thanks for understanding!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "386"
+    }
+  },
+  {
+    "index": 293,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Yo, EV 318. Got a better charging option closer to home. Please cancel my 9:15 to 11:15 AM slot. No hard feelings!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "318"
+    }
+  },
+  {
+    "index": 294,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Quick call—EV 434. Lunch break got moved, so I can’t make that 1:30 PM charge. Cancel it, please!",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "434"
+    }
+  },
+  {
+    "index": 295,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning! EV 30. My kid’s school called—early pickup. Won’t make the 8:45 charge window. Please cancel the reservation.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "30"
+    }
+  },
+  {
+    "index": 296,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Morning! EV 478. Took an earlier train and already charged elsewhere. No need for my 8–10:15 AM reservation—please cancel.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "478"
+    }
+  },
+  {
+    "index": 297,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 369 here. Got re-routed on my delivery route—won’t reach the station during my 1:30–6:15 PM window. Cancel the whole V2G session.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "369"
+    }
+  },
+  {
+    "index": 298,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "EV 364 speaking. Family emergency came up—I won’t be arriving at 8:45 PM as planned. Cancel my entire V2G-enabled session tonight.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "364"
+    }
+  },
+  {
+    "index": 299,
+    "split": "test",
+    "event_type": "CancelRequest",
+    "user_request": "Hi, EV 308. I’ve decided to charge elsewhere today, so please cancel my 9:45 AM to noon slot. And yeah, I had V2G on, but no worries—just wipe the whole request.",
+    "target_json": {
+      "RequestType": "CancelRequest",
+      "EV ID": "308"
+    }
+  }
+]

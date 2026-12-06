@@ -1,0 +1,29 @@
+{
+  "note": "The 600 training and 300 test files preserve the exact original labels used for fair semantic parsing benchmarks in the paper. During physical-dispatch reference verification, three samples were found to have an Expected Departure Time label that copied the prior Arrival Time despite the text retaining the original departure time.",
+  "errata": [
+    {
+      "split": "train",
+      "index": 69,
+      "field": "Expected Departure Time",
+      "original_label": "Day0_14:00",
+      "corrected_label": "Day0_17:45",
+      "reason": "The request explicitly retains its prior departure; the original label copies the prior arrival instead."
+    },
+    {
+      "split": "train",
+      "index": 220,
+      "field": "Expected Departure Time",
+      "original_label": "Day0_18:00",
+      "corrected_label": "Day0_21:30",
+      "reason": "The request explicitly retains its prior departure; the original label copies the prior arrival instead."
+    },
+    {
+      "split": "test",
+      "index": 146,
+      "field": "Expected Departure Time",
+      "original_label": "Day1_08:45",
+      "corrected_label": "Day1_11:00",
+      "reason": "The request explicitly retains its prior departure; the original label copies the prior arrival instead."
+    }
+  ]
+}
