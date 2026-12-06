@@ -46,7 +46,7 @@ Each record in `train_600.json` and `test_300.json` has the following fields:
 
 ## Label Errata Note
 
-`train_600.json` and `test_300.json` preserve the exact original labels used for all semantic parsing benchmarks reported in the paper so that published accuracy figures remain directly reproducible. Three samples (`train[69]`, `train[220]`, and `test[146]`) with a departure-time label discrepancy discovered during physical-reference auditing are transparently documented in `errata.json`.
+`train_600.json` and `test_300.json` preserve the exact original labels used for all semantic parsing benchmarks reported in the paper. Three samples (`train[69]`, `train[220]`, and `test[146]`) with a departure-time label discrepancy discovered during physical-reference auditing are transparently documented in `errata.json`.
 
 ## License
 
