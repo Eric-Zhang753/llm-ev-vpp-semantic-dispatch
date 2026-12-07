@@ -15,7 +15,7 @@ This directory releases the 900-sample natural-language-to-JSON dataset used in:
 ## Data Construction
 
 - **Underlying charging parameters**: Derived from public EV charging station session records of the City of Palo Alto.
-- **Natural-language generation**: A cloud-side LLM (`Qwen3-Max`) rewrites structured EV charging records into diverse colloquial user expressions using event-specific system prompts (excerpts are provided in Section VI, Fig. S1 of `supplementary_material.pdf`). The prompts instruct the model to vary wording, expression style, and parameter order.
+- **Natural-language generation**: A cloud-side LLM (`Qwen3-Max`) rewrites structured EV charging records into diverse colloquial user expressions using event-specific system prompts (excerpts are provided in Section V, Fig. S1 of `supplementary_material.pdf`). The prompts instruct the model to vary wording, expression style, and parameter order.
 - **Cross-set verification**: There are no identical normalized request texts between `train_600.json` and `test_300.json`, and no identical combinations of supplied demand parameters for `CreateRequest` or `UpdateRequest` across the two splits (even after excluding `EV ID`). Two `CancelRequest` labels share the same `EV ID` across the splits with distinct request texts.
 
 ## Schema
